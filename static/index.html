@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Portfolio Optimization Tool</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .policies-container {
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .policy-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border-left: 4px solid #667eea;
+        }
+
+        .policy-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .policy-name {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .remove-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .remove-btn:hover {
+            background: #c82333;
+        }
+
+        .results {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .results.show {
+            display: block;
+        }
+
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .success-badge {
+            background: #28a745;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .warning-badge {
+            background: #ffc107;
+            color: #333;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .metric-card {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .metric-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .metric-value {
+            font-size: 24px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .signed-lines-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .signed-lines-table th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .signed-lines-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .signed-lines-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 5px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s;
+        }
+
+        .violations {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            border-radius: 4px;
+        }
+
+        .violations h4 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .violations ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .violations li {
+            color: #856404;
+            padding: 5px 0;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .add-policy-btn {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .add-policy-btn:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Insurance Portfolio Optimization</h1>
+            <p>Minimize loss and optimize renewal decisions using Genetic Algorithm</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Portfolio Data</h2>
+                <div style="margin-bottom: 15px;">
+                    <button class="btn" onclick="generateSyntheticData()" id="generateBtn">Generate Synthetic Data (1,000 policies)</button>
+                    <button class="btn" onclick="loadPortfolio()" id="loadBtn" style="margin-left: 10px;">Load Existing Portfolio</button>
+                    <span id="dataStatus" style="margin-left: 15px; color: #666;"></span>
+                </div>
+                <div id="portfolioSummary" style="display: none;">
+                    <h3 style="margin-bottom: 15px;">Original Portfolio Overview</h3>
+                    <div class="grid">
+                        <div class="metric-card">
+                            <div class="metric-label">Total Policies</div>
+                            <div class="metric-value" id="totalPolicies">0</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">Active Policies</div>
+                            <div class="metric-value" id="activePolicies">0</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">Current Total Premium</div>
+                            <div class="metric-value" id="currentTotalPremium">$0</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">Current Total Coverage</div>
+                            <div class="metric-value" id="currentTotalCoverage">$0</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">Current Total Loss</div>
+                            <div class="metric-value" id="currentTotalLoss">$0</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">Current Loss Ratio</div>
+                            <div class="metric-value" id="currentLossRatio">0.00%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Constraints</h2>
+                <div class="grid">
+                    <div class="form-group">
+                        <label>Min Total Premium</label>
+                        <input type="number" id="minPremium" value="100000" step="1000" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label>Max Total Premium</label>
+                        <input type="number" id="maxPremium" value="500000" step="1000" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label>Max Total Coverage</label>
+                        <input type="number" id="maxCoverage" value="10000000" step="100000" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label>Min Policies Count (Optional)</label>
+                        <input type="number" id="minPolicies" step="1" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label>Max Policies Count (Optional)</label>
+                        <input type="number" id="maxPolicies" step="1" min="0">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Algorithm Parameters</h2>
+                <div class="grid">
+                    <div class="form-group">
+                        <label>Population Size</label>
+                        <input type="number" id="populationSize" value="100" step="10" min="10" max="1000">
+                    </div>
+                    <div class="form-group">
+                        <label>Generations</label>
+                        <input type="number" id="generations" value="100" step="10" min="10" max="1000">
+                    </div>
+                    <div class="form-group">
+                        <label>Mutation Rate</label>
+                        <input type="number" id="mutationRate" value="0.1" step="0.01" min="0" max="1">
+                    </div>
+                    <div class="form-group">
+                        <label>Crossover Rate</label>
+                        <input type="number" id="crossoverRate" value="0.8" step="0.01" min="0" max="1">
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn" onclick="optimize()" id="optimizeBtn">Optimize Portfolio</button>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p style="margin-top: 10px;">Optimizing portfolio... This may take a moment.</p>
+            </div>
+
+            <div class="results" id="results">
+                <div class="results-header">
+                    <h2 class="section-title" style="margin: 0;">Optimization Results</h2>
+                    <span id="successBadge"></span>
+                </div>
+
+                <div class="results-grid">
+                    <div class="metric-card">
+                        <div class="metric-label">Total Premium</div>
+                        <div class="metric-value" id="totalPremium">$0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Total Coverage</div>
+                        <div class="metric-value" id="totalCoverage">$0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Total Expected Loss</div>
+                        <div class="metric-value" id="totalLoss">$0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Loss Ratio</div>
+                        <div class="metric-value" id="lossRatio">0.00%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Policies to Renew</div>
+                        <div class="metric-value" id="renewalCount">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-label">Fitness Score</div>
+                        <div class="metric-value" id="fitnessScore">0.00</div>
+                    </div>
+                </div>
+
+                <div style="margin: 20px 0 10px 0; display: flex; justify-content: space-between; align-items: center;">
+                    <h3 style="margin: 0;">Top 20 Policies - Renewal Decisions & Signed Line Allocations</h3>
+                    <button class="btn" id="downloadBtn" onclick="downloadCSV()" style="display: none;">Download Optimized CSV</button>
+                </div>
+                <div style="max-height: 600px; overflow-y: auto;">
+                    <table class="signed-lines-table">
+                        <thead>
+                            <tr>
+                                <th>Renew?</th>
+                                <th>Policy ID</th>
+                                <th>Policy Name</th>
+                                <th>Current Signed Line</th>
+                                <th>Target Signed Line</th>
+                                <th>Allocated Premium</th>
+                                <th>Expected Loss</th>
+                                <th>Loss Ratio</th>
+                            </tr>
+                        </thead>
+                        <tbody id="signedLinesTableBody">
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top: 10px; color: #666; font-size: 14px;">
+                    <em>Note: Showing top 20 policies by premium. Full results saved to CSV file.</em>
+                </p>
+
+                <div id="violationsContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let portfolioData = null;
+        let topPolicies = [];
+
+        async function generateSyntheticData() {
+            const btn = document.getElementById('generateBtn');
+            const status = document.getElementById('dataStatus');
+            
+            btn.disabled = true;
+            status.textContent = 'Generating synthetic data...';
+            
+            try {
+                const response = await fetch('/api/generate-synthetic?num_policies=1000');
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.detail || 'Failed to generate data');
+                }
+                
+                portfolioData = data;
+                updatePortfolioSummary(data);
+                document.getElementById('portfolioSummary').style.display = 'block';
+                status.textContent = `✓ Generated ${data.total_policies.toLocaleString()} policies`;
+                status.style.color = '#28a745';
+            } catch (error) {
+                status.textContent = 'Error: ' + error.message;
+                status.style.color = '#dc3545';
+            } finally {
+                btn.disabled = false;
+            }
+        }
+
+        async function loadPortfolio() {
+            const btn = document.getElementById('loadBtn');
+            const status = document.getElementById('dataStatus');
+            
+            btn.disabled = true;
+            status.textContent = 'Loading portfolio...';
+            
+            try {
+                const response = await fetch('/api/load-portfolio');
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.detail || 'Failed to load portfolio');
+                }
+                
+                portfolioData = data;
+                updatePortfolioSummary(data);
+                document.getElementById('portfolioSummary').style.display = 'block';
+                status.textContent = `✓ Loaded ${data.total_policies.toLocaleString()} policies`;
+                status.style.color = '#28a745';
+            } catch (error) {
+                status.textContent = 'Error: ' + error.message;
+                status.style.color = '#dc3545';
+            } finally {
+                btn.disabled = false;
+            }
+        }
+
+        function updatePortfolioSummary(data) {
+            document.getElementById('totalPolicies').textContent = data.total_policies.toLocaleString();
+            document.getElementById('activePolicies').textContent = data.active_policies.toLocaleString();
+            document.getElementById('currentTotalPremium').textContent = '$' + data.total_premium.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('currentTotalCoverage').textContent = '$' + data.total_coverage.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('currentTotalLoss').textContent = '$' + data.total_loss.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('currentLossRatio').textContent = data.loss_ratio.toFixed(2) + '%';
+            
+            // Update constraints with defaults
+            if (data.constraints) {
+                document.getElementById('minPremium').value = Math.floor(data.constraints.min_total_premium);
+                document.getElementById('maxPremium').value = Math.ceil(data.constraints.max_total_premium);
+                document.getElementById('maxCoverage').value = Math.ceil(data.constraints.max_total_coverage);
+            }
+        }
+
+        async function optimize() {
+            if (!portfolioData) {
+                alert('Please generate or load portfolio data first.');
+                return;
+            }
+
+            const constraints = {
+                min_total_premium: parseFloat(document.getElementById('minPremium').value),
+                max_total_premium: parseFloat(document.getElementById('maxPremium').value),
+                max_total_coverage: parseFloat(document.getElementById('maxCoverage').value),
+                min_policies_count: document.getElementById('minPolicies').value ? parseInt(document.getElementById('minPolicies').value) : null,
+                max_policies_count: document.getElementById('maxPolicies').value ? parseInt(document.getElementById('maxPolicies').value) : null
+            };
+
+            const request = {
+                policies: [],  // Empty - will load from CSV
+                constraints: constraints,
+                population_size: parseInt(document.getElementById('populationSize').value),
+                generations: parseInt(document.getElementById('generations').value),
+                mutation_rate: parseFloat(document.getElementById('mutationRate').value),
+                crossover_rate: parseFloat(document.getElementById('crossoverRate').value)
+            };
+
+            // Show loading
+            document.getElementById('loading').classList.add('show');
+            document.getElementById('results').classList.remove('show');
+            document.getElementById('optimizeBtn').disabled = true;
+
+            try {
+                const response = await fetch('/api/optimize', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(request)
+                });
+
+                // Check if response is JSON
+                const contentType = response.headers.get('content-type');
+                if (!contentType || !contentType.includes('application/json')) {
+                    const text = await response.text();
+                    throw new Error(`Server returned non-JSON response: ${text.substring(0, 200)}`);
+                }
+
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(result.detail || result.message || 'Optimization failed');
+                }
+
+                // Load top 20 policies from CSV for display
+                await loadTopPolicies(result);
+                displayResults(result);
+            } catch (error) {
+                console.error('Optimization error:', error);
+                alert('Error: ' + (error.message || 'Unknown error occurred. Please check the console for details.'));
+            } finally {
+                document.getElementById('loading').classList.remove('show');
+                document.getElementById('optimizeBtn').disabled = false;
+            }
+        }
+
+        async function loadTopPolicies(result) {
+            // Load top 20 policies from API
+            try {
+                const response = await fetch('/api/top-policies?limit=20');
+                if (response.ok) {
+                    topPolicies = await response.json();
+                } else {
+                    topPolicies = [];
+                }
+            } catch (error) {
+                console.error('Error loading top policies:', error);
+                topPolicies = [];
+            }
+        }
+
+        function displayResults(result) {
+            // Update metrics
+            document.getElementById('totalPremium').textContent = '$' + result.total_premium.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('totalCoverage').textContent = '$' + result.total_coverage.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            document.getElementById('totalLoss').textContent = '$' + result.total_loss.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+            
+            const lossRatio = result.total_premium > 0 ? (result.total_loss / result.total_premium) * 100 : 0;
+            document.getElementById('lossRatio').textContent = lossRatio.toFixed(2) + '%';
+            
+            const renewalCount = Object.values(result.renewals).filter(r => r).length;
+            document.getElementById('renewalCount').textContent = renewalCount.toLocaleString();
+            
+            document.getElementById('fitnessScore').textContent = result.fitness_score.toFixed(4);
+
+            // Update success badge
+            const badge = document.getElementById('successBadge');
+            if (result.success) {
+                badge.textContent = '✓ Valid Solution';
+                badge.className = 'success-badge';
+            } else {
+                badge.textContent = '⚠ Constraint Violations';
+                badge.className = 'warning-badge';
+            }
+
+            // Update signed lines table with top 20 policies
+            const tbody = document.getElementById('signedLinesTableBody');
+            if (topPolicies.length > 0) {
+                tbody.innerHTML = topPolicies.map(policy => {
+                    const renew = policy.renew === true || policy.renew === 'True' || policy.renew === 1;
+                    const targetSignedLine = parseFloat(policy.target_signed_line) || 0;
+                    const currentSignedLine = parseFloat(policy.current_signed_line) || 0;
+                    const allocatedPremium = parseFloat(policy.allocated_premium) || 0;
+                    const expectedLoss = parseFloat(policy.expected_loss) || 0;
+                    const lossRatio = parseFloat(policy.loss_ratio) || 0;
+                    
+                    return `
+                        <tr style="${!renew ? 'opacity: 0.6;' : ''}">
+                            <td><strong>${renew ? '✓ YES' : '✗ NO'}</strong></td>
+                            <td>${policy.id}</td>
+                            <td>${policy.name}</td>
+                            <td>${(currentSignedLine * 100).toFixed(2)}%</td>
+                            <td>
+                                ${renew ? (targetSignedLine * 100).toFixed(2) + '%' : 'N/A'}
+                                ${renew ? `<div class="progress-bar"><div class="progress-fill" style="width: ${targetSignedLine * 100}%"></div></div>` : ''}
+                            </td>
+                            <td>$${allocatedPremium.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2})}</td>
+                            <td>$${expectedLoss.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2})}</td>
+                            <td>${(lossRatio * 100).toFixed(2)}%</td>
+                        </tr>
+                    `;
+                }).join('');
+            } else {
+                tbody.innerHTML = '<tr><td colspan="8" style="text-align: center; padding: 20px;">Loading top policies...</td></tr>';
+            }
+
+            // Display violations if any
+            const violationsContainer = document.getElementById('violationsContainer');
+            if (result.constraint_violations && result.constraint_violations.length > 0) {
+                violationsContainer.innerHTML = `
+                    <div class="violations">
+                        <h4>⚠ Constraint Violations</h4>
+                        <ul>
+                            ${result.constraint_violations.map(v => `<li>${v}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            } else {
+                violationsContainer.innerHTML = '';
+            }
+
+            // Show download button
+            if (result.output_filename) {
+                document.getElementById('downloadBtn').style.display = 'block';
+                window.outputFilename = result.output_filename;
+            }
+
+            // Show results
+            document.getElementById('results').classList.add('show');
+        }
+
+        function downloadCSV() {
+            window.open('/api/download-csv?filename=optimized_portfolio.csv', '_blank');
+        }
+
+        // Initialize
+        window.onload = function() {
+            // Try to load existing portfolio
+            loadPortfolio();
+        };
+    </script>
+</body>
+</html>

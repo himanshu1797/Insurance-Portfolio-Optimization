@@ -1,0 +1,1001 @@
+id,name,current_premium,current_coverage,current_signed_line,market_expected_loss,market_estimated_premium,min_signed_line,max_signed_line
+POL-000001,Marine Cargo - Construction,10000.0,160000.0,0.8796,3269.0,10606.0,0.0,1.0
+POL-000002,Product Liability - Technology,10000.0,170000.0,0.3738,4226.0,10148.0,0.0,0.6461
+POL-000003,Crime Insurance - Healthcare,10000.0,280000.0,0.0,3383.0,11081.0,0.0,1.0
+POL-000004,Umbrella Coverage - Energy,10000.0,100000.0,0.3169,7028.0,11099.0,0.1173,1.0
+POL-000005,Cyber Liability - Technology,10000.0,320000.0,0.8581,6504.0,9698.0,0.0,1.0
+POL-000006,Fiduciary Liability - Real Estate,10000.0,300000.0,0.0,6225.0,12067.0,0.0,1.0
+POL-000007,Employment Practices - Professional Services,10000.0,160000.0,0.4811,2863.0,9369.0,0.2134,1.0
+POL-000008,Errors & Omissions - Retail,10000.0,470000.0,0.9235,4091.0,12100.0,0.0,1.0
+POL-000009,Directors & Officers - Healthcare,10000.0,320000.0,0.9745,4769.0,12093.0,0.0,0.8553
+POL-000010,Umbrella Coverage - Hospitality,12494.0,337338.0,0.9062,7117.0,12309.0,0.1813,1.0
+POL-000011,Environmental Liability - Construction,10000.0,370000.0,0.0,3677.0,10746.0,0.0,1.0
+POL-000012,Cyber Liability - Education,12199.0,268378.0,0.4207,8484.0,15176.0,0.1058,1.0
+POL-000013,Product Liability - Transportation,10000.0,370000.0,0.3197,4190.0,8009.0,0.0,0.627
+POL-000014,Employment Practices - Real Estate,79030.0,2291870.0,0.3564,28596.0,57070.0,0.0836,1.0
+POL-000015,Workers Compensation - Technology,10000.0,320000.0,0.1728,5726.0,9217.0,0.0,1.0
+POL-000016,Product Liability - Education,24512.0,1029504.0,0.2356,15846.0,24632.0,0.0,1.0
+POL-000017,Umbrella Coverage - Healthcare,10000.0,130000.0,0.0,5960.0,9385.0,0.0,1.0
+POL-000018,General Liability - Real Estate,18031.0,558961.0,0.3057,7353.0,14514.0,0.0,1.0
+POL-000019,Fiduciary Liability - Professional Services,16698.0,283866.0,0.7303,9315.0,20171.0,0.0,1.0
+POL-000020,Commercial Property - Transportation,10000.0,410000.0,0.6226,6365.0,9233.0,0.0,1.0
+POL-000021,General Liability - Financial Services,10000.0,170000.0,0.5445,4824.0,8072.0,0.0,1.0
+POL-000022,Employment Practices - Education,10000.0,240000.0,0.3196,8432.0,12838.0,0.0,1.0
+POL-000023,Fiduciary Liability - Manufacturing,10000.0,170000.0,0.3527,2649.0,7145.0,0.0,1.0
+POL-000024,Directors & Officers - Financial Services,66091.0,1586184.0,0.9355,43349.0,63243.0,0.0,1.0
+POL-000025,Directors & Officers - Real Estate,10000.0,240000.0,0.8598,10120.0,12580.0,0.0,1.0
+POL-000026,Crime Insurance - Education,10000.0,210000.0,0.8638,4074.0,7819.0,0.0,1.0
+POL-000027,General Liability - Energy,10000.0,100000.0,0.2748,2378.0,7425.0,0.0,0.7894
+POL-000028,Marine Cargo - Financial Services,10000.0,230000.0,0.9837,4814.0,12033.0,0.091,1.0
+POL-000029,Directors & Officers - Manufacturing,10000.0,480000.0,0.8578,4734.0,8166.0,0.0398,1.0
+POL-000030,Umbrella Coverage - Healthcare,13962.0,572442.0,0.4951,12321.0,10430.0,0.0,1.0
+POL-000031,Directors & Officers - Manufacturing,10000.0,200000.0,0.7431,7474.0,10961.0,0.0,1.0
+POL-000032,Product Liability - Real Estate,10000.0,110000.0,0.2428,2599.0,7720.0,0.0934,1.0
+POL-000033,Directors & Officers - Professional Services,10000.0,280000.0,0.1433,5132.0,12694.0,0.28,1.0
+POL-000034,Professional Liability - Retail,18035.0,667295.0,0.9495,12667.0,22842.0,0.0,1.0
+POL-000035,Workers Compensation - Professional Services,10000.0,420000.0,0.8384,4467.0,10908.0,0.0,1.0
+POL-000036,Environmental Liability - Healthcare,10000.0,340000.0,0.6902,4062.0,9312.0,0.0,1.0
+POL-000037,Umbrella Coverage - Retail,11455.0,126005.0,0.9708,6214.0,11784.0,0.0,1.0
+POL-000038,Cyber Liability - Technology,10000.0,200000.0,0.8804,5931.0,10371.0,0.0,1.0
+POL-000039,Fiduciary Liability - Manufacturing,10000.0,250000.0,0.19,4676.0,7320.0,0.0,1.0
+POL-000040,Crime Insurance - Construction,101300.0,3241600.0,0.5036,50488.0,88731.0,0.0,1.0
+POL-000041,Auto Liability - Real Estate,10000.0,120000.0,0.4974,4274.0,12326.0,0.2285,1.0
+POL-000042,Environmental Liability - Financial Services,10000.0,130000.0,0.1655,3967.0,11931.0,0.296,1.0
+POL-000043,Commercial Property - Financial Services,10000.0,410000.0,0.4818,11770.0,12438.0,0.1406,0.5594
+POL-000044,Environmental Liability - Energy,10000.0,390000.0,0.3138,3132.0,9401.0,0.0,1.0
+POL-000045,Umbrella Coverage - Professional Services,10000.0,220000.0,0.9322,7235.0,12514.0,0.0499,1.0
+POL-000046,Crime Insurance - Manufacturing,10239.0,358365.0,0.911,5064.0,7446.0,0.0,1.0
+POL-000047,Employment Practices - Retail,10000.0,280000.0,0.6253,5185.0,7466.0,0.0,1.0
+POL-000048,Commercial Property - Retail,10000.0,420000.0,0.2464,8475.0,12465.0,0.0,1.0
+POL-000049,General Liability - Hospitality,19268.0,944132.0,0.6347,11393.0,17891.0,0.0,1.0
+POL-000050,Workers Compensation - Manufacturing,10000.0,100000.0,0.7225,6789.0,10206.0,0.0,1.0
+POL-000051,Umbrella Coverage - Hospitality,10000.0,180000.0,0.3473,4968.0,8243.0,0.0806,0.7491
+POL-000052,Product Liability - Financial Services,10000.0,430000.0,0.8347,14035.0,12807.0,0.0,1.0
+POL-000053,Marine Cargo - Retail,24683.0,444294.0,0.1131,10266.0,22470.0,0.0,1.0
+POL-000054,Cyber Liability - Energy,15137.0,454110.0,0.4569,11043.0,16245.0,0.278,1.0
+POL-000055,Employment Practices - Construction,10197.0,295713.0,0.6701,6579.0,8607.0,0.0456,0.8204
+POL-000056,Professional Liability - Construction,10000.0,230000.0,0.0,3631.0,9843.0,0.0123,1.0
+POL-000057,Employment Practices - Hospitality,10000.0,180000.0,0.5531,12252.0,11142.0,0.0,0.9368
+POL-000058,Crime Insurance - Manufacturing,10000.0,210000.0,0.0,4408.0,11489.0,0.0,1.0
+POL-000059,Umbrella Coverage - Professional Services,10000.0,390000.0,0.3272,5692.0,11280.0,0.0,0.7237
+POL-000060,Workers Compensation - Healthcare,10000.0,190000.0,0.4396,2738.0,7120.0,0.0,0.9453
+POL-000061,Cyber Liability - Energy,17447.0,505963.0,0.5834,8676.0,18356.0,0.0851,1.0
+POL-000062,Umbrella Coverage - Technology,12651.0,240369.0,0.3973,12955.0,15942.0,0.0,1.0
+POL-000063,Fiduciary Liability - Education,10000.0,460000.0,0.9776,6248.0,9944.0,0.0,1.0
+POL-000064,Umbrella Coverage - Healthcare,15505.0,666715.0,0.9712,10384.0,17467.0,0.0,1.0
+POL-000065,Fiduciary Liability - Financial Services,10000.0,290000.0,0.1466,6599.0,9019.0,0.0,1.0
+POL-000066,General Liability - Construction,10000.0,200000.0,0.7842,4913.0,10573.0,0.0,1.0
+POL-000067,Fiduciary Liability - Professional Services,10000.0,170000.0,0.767,3717.0,10446.0,0.0,1.0
+POL-000068,Fiduciary Liability - Healthcare,10000.0,160000.0,0.0,4874.0,10991.0,0.0,1.0
+POL-000069,Professional Liability - Transportation,10000.0,280000.0,0.7728,6608.0,10016.0,0.0,1.0
+POL-000070,Professional Liability - Transportation,10000.0,340000.0,0.9458,3829.0,10766.0,0.0,1.0
+POL-000071,Cyber Liability - Real Estate,14547.0,596427.0,0.2841,9879.0,16415.0,0.1609,1.0
+POL-000072,Environmental Liability - Transportation,16824.0,572016.0,0.5859,10157.0,16686.0,0.1795,1.0
+POL-000073,Umbrella Coverage - Education,19307.0,926736.0,0.3046,10057.0,18421.0,0.0,0.5504
+POL-000074,Commercial Property - Transportation,10000.0,440000.0,0.0,6950.0,10390.0,0.0,1.0
+POL-000075,Employment Practices - Hospitality,10000.0,170000.0,0.0,3515.0,8992.0,0.0,1.0
+POL-000076,Directors & Officers - Energy,10000.0,180000.0,0.6433,4959.0,7685.0,0.0,1.0
+POL-000077,Errors & Omissions - Technology,10000.0,110000.0,0.0,3108.0,8489.0,0.0934,1.0
+POL-000078,Errors & Omissions - Financial Services,13947.0,251046.0,0.5637,9373.0,17926.0,0.0,1.0
+POL-000079,Professional Liability - Manufacturing,10000.0,250000.0,0.8198,5002.0,9096.0,0.0,1.0
+POL-000080,Workers Compensation - Technology,10000.0,210000.0,0.5749,5090.0,10206.0,0.0,0.6672
+POL-000081,Marine Cargo - Real Estate,10000.0,450000.0,0.8207,8326.0,12873.0,0.0,1.0
+POL-000082,Workers Compensation - Transportation,15677.0,266509.0,0.6355,9277.0,14165.0,0.0,1.0
+POL-000083,Workers Compensation - Transportation,13245.0,569535.0,0.7013,7178.0,10900.0,0.0257,1.0
+POL-000084,Workers Compensation - Healthcare,10700.0,353100.0,0.9034,5142.0,12737.0,0.0,1.0
+POL-000085,Employment Practices - Construction,10000.0,320000.0,0.365,4518.0,12690.0,0.0,1.0
+POL-000086,Fiduciary Liability - Real Estate,30530.0,1251730.0,0.1202,14549.0,26292.0,0.0,0.9175
+POL-000087,Cyber Liability - Hospitality,10000.0,200000.0,0.9229,3156.0,7706.0,0.0,1.0
+POL-000088,Umbrella Coverage - Professional Services,10000.0,180000.0,0.2232,6683.0,12400.0,0.0,1.0
+POL-000089,Marine Cargo - Hospitality,10000.0,250000.0,0.1423,2663.0,7997.0,0.0,1.0
+POL-000090,Directors & Officers - Education,14298.0,300258.0,0.7471,6158.0,12557.0,0.0,1.0
+POL-000091,Directors & Officers - Transportation,12194.0,146328.0,0.6372,3762.0,10981.0,0.2185,1.0
+POL-000092,Errors & Omissions - Transportation,10000.0,270000.0,0.8372,4822.0,11796.0,0.0,1.0
+POL-000093,Employment Practices - Education,10000.0,170000.0,0.8857,6420.0,11393.0,0.0,1.0
+POL-000094,Auto Liability - Technology,12322.0,357338.0,0.9889,16428.0,15605.0,0.0,1.0
+POL-000095,Directors & Officers - Financial Services,10000.0,460000.0,0.0,8166.0,12665.0,0.0,1.0
+POL-000096,Umbrella Coverage - Real Estate,17416.0,191576.0,0.307,14098.0,13451.0,0.0,1.0
+POL-000097,Employment Practices - Real Estate,10432.0,427712.0,0.6633,5051.0,12847.0,0.261,0.9374
+POL-000098,Environmental Liability - Technology,10000.0,470000.0,0.9981,4194.0,9104.0,0.0,1.0
+POL-000099,Professional Liability - Professional Services,10000.0,390000.0,0.1994,3819.0,9127.0,0.0,0.5089
+POL-000100,Fiduciary Liability - Energy,10000.0,140000.0,0.212,5140.0,12738.0,0.0,1.0
+POL-000101,Crime Insurance - Transportation,47592.0,761472.0,0.0,22354.0,39929.0,0.0,1.0
+POL-000102,Umbrella Coverage - Education,10000.0,170000.0,0.2678,3773.0,11677.0,0.0,1.0
+POL-000103,Workers Compensation - Construction,23366.0,864542.0,0.8342,10039.0,19502.0,0.0,1.0
+POL-000104,General Liability - Education,10000.0,450000.0,0.2166,7952.0,12332.0,0.0,1.0
+POL-000105,Directors & Officers - Education,10000.0,240000.0,0.7511,8080.0,9975.0,0.0,0.9256
+POL-000106,Professional Liability - Healthcare,10000.0,420000.0,0.7102,6771.0,10394.0,0.0,1.0
+POL-000107,Commercial Property - Education,10374.0,446082.0,0.7121,4038.0,11112.0,0.0,1.0
+POL-000108,Workers Compensation - Real Estate,13288.0,132880.0,0.0,3342.0,11124.0,0.0,1.0
+POL-000109,Employment Practices - Real Estate,12640.0,176960.0,0.1082,12672.0,15056.0,0.1297,1.0
+POL-000110,Employment Practices - Professional Services,10000.0,170000.0,0.8099,5459.0,8042.0,0.2313,1.0
+POL-000111,Product Liability - Manufacturing,10000.0,350000.0,0.4453,3317.0,7393.0,0.0,1.0
+POL-000112,Marine Cargo - Hospitality,34589.0,553424.0,0.9499,13451.0,26333.0,0.0,1.0
+POL-000113,General Liability - Construction,10000.0,480000.0,0.4891,7032.0,12661.0,0.0,1.0
+POL-000114,Workers Compensation - Education,15072.0,391872.0,0.0,3945.0,12629.0,0.0,1.0
+POL-000115,Crime Insurance - Professional Services,11238.0,191046.0,0.0,8358.0,13103.0,0.0,1.0
+POL-000116,Employment Practices - Retail,10000.0,460000.0,0.0,2437.0,8112.0,0.0,1.0
+POL-000117,Cyber Liability - Construction,10000.0,160000.0,0.3933,7312.0,10541.0,0.1394,1.0
+POL-000118,General Liability - Financial Services,10000.0,210000.0,0.8741,10981.0,11679.0,0.0726,1.0
+POL-000119,Crime Insurance - Financial Services,24968.0,798976.0,0.3938,22086.0,25233.0,0.0236,1.0
+POL-000120,General Liability - Financial Services,15131.0,484192.0,0.8205,4241.0,12408.0,0.0,1.0
+POL-000121,Product Liability - Energy,31960.0,1406240.0,0.8216,9589.0,28881.0,0.0,1.0
+POL-000122,Umbrella Coverage - Financial Services,10000.0,280000.0,0.5738,8315.0,11389.0,0.0,1.0
+POL-000123,Environmental Liability - Healthcare,10000.0,410000.0,0.5484,4043.0,10332.0,0.0,1.0
+POL-000124,Workers Compensation - Professional Services,10000.0,170000.0,0.165,3484.0,7183.0,0.0,1.0
+POL-000125,Environmental Liability - Transportation,10000.0,240000.0,0.0,3847.0,7240.0,0.0,1.0
+POL-000126,Cyber Liability - Technology,10000.0,330000.0,0.6895,5746.0,12952.0,0.0,1.0
+POL-000127,Directors & Officers - Manufacturing,10341.0,475686.0,0.3138,8512.0,13265.0,0.0,1.0
+POL-000128,Employment Practices - Transportation,10000.0,330000.0,0.1857,5015.0,10912.0,0.0,0.7942
+POL-000129,Employment Practices - Transportation,10000.0,190000.0,0.0,4628.0,9652.0,0.0,0.7247
+POL-000130,Professional Liability - Education,10000.0,470000.0,0.4233,4106.0,9276.0,0.0,1.0
+POL-000131,Professional Liability - Professional Services,18006.0,576192.0,0.1308,18973.0,23264.0,0.192,1.0
+POL-000132,Directors & Officers - Retail,10000.0,130000.0,0.6262,5475.0,11129.0,0.0,0.6616
+POL-000133,Environmental Liability - Energy,10000.0,300000.0,0.579,5984.0,7754.0,0.0,1.0
+POL-000134,Professional Liability - Technology,11219.0,190723.0,0.2405,3792.0,9432.0,0.0,1.0
+POL-000135,Errors & Omissions - Hospitality,10000.0,400000.0,0.816,8462.0,12512.0,0.0,1.0
+POL-000136,Auto Liability - Hospitality,10000.0,230000.0,0.6445,6211.0,8908.0,0.0,0.6443
+POL-000137,Errors & Omissions - Construction,19954.0,937838.0,0.9112,15850.0,24478.0,0.0,1.0
+POL-000138,Marine Cargo - Energy,13069.0,300587.0,0.6488,7046.0,13566.0,0.0,1.0
+POL-000139,Workers Compensation - Professional Services,10000.0,160000.0,0.7834,6807.0,10002.0,0.0,1.0
+POL-000140,Environmental Liability - Hospitality,10000.0,140000.0,0.574,3879.0,8476.0,0.0,1.0
+POL-000141,Employment Practices - Education,21540.0,581580.0,0.0,8989.0,15999.0,0.0,1.0
+POL-000142,Environmental Liability - Financial Services,10000.0,170000.0,0.6556,6811.0,10138.0,0.0,1.0
+POL-000143,Umbrella Coverage - Construction,10000.0,490000.0,0.0,11448.0,10134.0,0.0,1.0
+POL-000144,Crime Insurance - Transportation,26097.0,1069977.0,0.926,27602.0,24915.0,0.0,1.0
+POL-000145,Crime Insurance - Education,57497.0,2357377.0,0.2573,32036.0,52693.0,0.0,1.0
+POL-000146,Cyber Liability - Technology,10436.0,407004.0,0.0,6982.0,11509.0,0.1272,1.0
+POL-000147,Commercial Property - Healthcare,10000.0,310000.0,0.381,4652.0,8381.0,0.0,1.0
+POL-000148,Auto Liability - Energy,17984.0,881216.0,0.7256,9950.0,16951.0,0.0,1.0
+POL-000149,Employment Practices - Healthcare,10000.0,460000.0,0.3384,5005.0,10871.0,0.0,1.0
+POL-000150,Marine Cargo - Construction,17313.0,467451.0,0.0,19457.0,19074.0,0.0,1.0
+POL-000151,Workers Compensation - Financial Services,10000.0,170000.0,0.4406,4391.0,9177.0,0.0,1.0
+POL-000152,Umbrella Coverage - Construction,10000.0,480000.0,0.7794,3762.0,8022.0,0.0,0.6504
+POL-000153,Professional Liability - Construction,10000.0,140000.0,0.0,4324.0,7120.0,0.0,1.0
+POL-000154,Cyber Liability - Financial Services,10000.0,200000.0,0.8782,3873.0,10650.0,0.0353,1.0
+POL-000155,Environmental Liability - Technology,10000.0,190000.0,0.8428,5634.0,8678.0,0.2359,1.0
+POL-000156,Employment Practices - Retail,10000.0,250000.0,0.4575,5832.0,10238.0,0.0,1.0
+POL-000157,Workers Compensation - Real Estate,10000.0,260000.0,0.7255,5049.0,9076.0,0.0,0.931
+POL-000158,Cyber Liability - Manufacturing,10000.0,340000.0,0.2574,3590.0,10015.0,0.0,0.5129
+POL-000159,Auto Liability - Construction,10000.0,470000.0,0.0,2600.0,8666.0,0.1808,1.0
+POL-000160,Crime Insurance - Healthcare,10000.0,320000.0,0.2906,5427.0,9907.0,0.0,1.0
+POL-000161,Auto Liability - Healthcare,10000.0,370000.0,0.6699,3251.0,8373.0,0.1967,1.0
+POL-000162,General Liability - Retail,10000.0,450000.0,0.2752,5809.0,9206.0,0.0,1.0
+POL-000163,Fiduciary Liability - Real Estate,10000.0,100000.0,0.7843,3019.0,7822.0,0.0724,1.0
+POL-000164,General Liability - Retail,10000.0,480000.0,0.1988,6560.0,10287.0,0.1465,1.0
+POL-000165,Cyber Liability - Professional Services,17959.0,610606.0,0.0,5934.0,16799.0,0.1976,1.0
+POL-000166,General Liability - Professional Services,11488.0,149344.0,0.9373,6165.0,9785.0,0.0,1.0
+POL-000167,Product Liability - Transportation,10054.0,281512.0,0.0,3663.0,7675.0,0.0114,1.0
+POL-000168,Commercial Property - Healthcare,10000.0,120000.0,0.9609,4782.0,11425.0,0.0,1.0
+POL-000169,Marine Cargo - Healthcare,10000.0,130000.0,0.7879,6365.0,8590.0,0.0,1.0
+POL-000170,Professional Liability - Energy,10000.0,490000.0,0.1094,2795.0,8532.0,0.0,1.0
+POL-000171,Crime Insurance - Technology,10000.0,280000.0,0.5374,6843.0,12521.0,0.0131,0.7993
+POL-000172,Auto Liability - Energy,10000.0,250000.0,0.4498,5358.0,7982.0,0.0,1.0
+POL-000173,Commercial Property - Transportation,13624.0,272480.0,0.6725,6797.0,11343.0,0.0,1.0
+POL-000174,Errors & Omissions - Financial Services,10000.0,400000.0,0.5856,11851.0,11367.0,0.2895,1.0
+POL-000175,Marine Cargo - Transportation,10000.0,400000.0,0.6507,2576.0,7635.0,0.0,1.0
+POL-000176,Directors & Officers - Transportation,10000.0,280000.0,0.322,3857.0,11358.0,0.0,1.0
+POL-000177,Errors & Omissions - Energy,28526.0,969884.0,0.4198,10084.0,33383.0,0.0,0.8729
+POL-000178,Fiduciary Liability - Energy,10284.0,493632.0,0.3942,5281.0,8117.0,0.0,1.0
+POL-000179,Environmental Liability - Construction,12014.0,396462.0,0.4714,13555.0,13424.0,0.0,1.0
+POL-000180,Cyber Liability - Manufacturing,10000.0,330000.0,0.6781,3876.0,7389.0,0.0,1.0
+POL-000181,General Liability - Technology,10000.0,220000.0,0.2341,7739.0,11172.0,0.0,1.0
+POL-000182,Workers Compensation - Construction,10000.0,140000.0,0.3123,10157.0,9228.0,0.0,1.0
+POL-000183,Product Liability - Manufacturing,33259.0,1363619.0,0.4689,21170.0,40039.0,0.0,1.0
+POL-000184,Environmental Liability - Hospitality,10000.0,230000.0,0.1218,6081.0,11990.0,0.0,1.0
+POL-000185,Umbrella Coverage - Healthcare,17137.0,736891.0,0.8224,5904.0,16707.0,0.2184,1.0
+POL-000186,Commercial Property - Transportation,10000.0,390000.0,0.243,11467.0,10661.0,0.0,1.0
+POL-000187,Fiduciary Liability - Transportation,10000.0,200000.0,0.9156,5130.0,8497.0,0.0,1.0
+POL-000188,Employment Practices - Energy,10000.0,290000.0,0.1564,12017.0,12438.0,0.0,1.0
+POL-000189,Crime Insurance - Technology,10000.0,150000.0,0.0,5757.0,9360.0,0.0,1.0
+POL-000190,Directors & Officers - Technology,28986.0,434790.0,0.2721,17766.0,26173.0,0.0,1.0
+POL-000191,Commercial Property - Technology,10000.0,130000.0,0.5906,5946.0,12883.0,0.0,1.0
+POL-000192,Commercial Property - Manufacturing,27615.0,938910.0,0.8622,27280.0,26432.0,0.0,0.931
+POL-000193,Workers Compensation - Real Estate,10000.0,300000.0,0.0,10663.0,9755.0,0.0,1.0
+POL-000194,Cyber Liability - Hospitality,10000.0,230000.0,0.5674,5363.0,8229.0,0.0,1.0
+POL-000195,Auto Liability - Transportation,15201.0,471231.0,0.1949,7519.0,16630.0,0.0,1.0
+POL-000196,Professional Liability - Professional Services,10000.0,300000.0,0.8136,6479.0,10465.0,0.0,1.0
+POL-000197,Professional Liability - Technology,11052.0,453132.0,0.8715,9530.0,13745.0,0.0606,1.0
+POL-000198,Directors & Officers - Professional Services,10000.0,420000.0,0.8187,4444.0,12806.0,0.0,1.0
+POL-000199,Commercial Property - Real Estate,10063.0,221386.0,0.0,4560.0,12959.0,0.0,0.5147
+POL-000200,Cyber Liability - Technology,10000.0,180000.0,0.9761,6019.0,9021.0,0.2279,1.0
+POL-000201,General Liability - Professional Services,10000.0,290000.0,0.0,5269.0,9011.0,0.0,0.6199
+POL-000202,Cyber Liability - Technology,10000.0,230000.0,0.7739,4809.0,10906.0,0.0,1.0
+POL-000203,Crime Insurance - Education,10000.0,370000.0,0.7177,4763.0,7417.0,0.0,1.0
+POL-000204,Marine Cargo - Healthcare,10000.0,370000.0,0.3748,7050.0,8275.0,0.0,1.0
+POL-000205,Employment Practices - Manufacturing,13380.0,481680.0,0.9165,5079.0,14750.0,0.0,1.0
+POL-000206,Cyber Liability - Retail,12792.0,396552.0,0.9791,3106.0,9804.0,0.0,1.0
+POL-000207,Marine Cargo - Financial Services,10000.0,460000.0,0.8244,4198.0,7108.0,0.0,1.0
+POL-000208,Employment Practices - Healthcare,13672.0,601568.0,0.7333,11497.0,14005.0,0.1406,1.0
+POL-000209,Errors & Omissions - Retail,10000.0,390000.0,0.9126,6508.0,12113.0,0.0,1.0
+POL-000210,Marine Cargo - Manufacturing,10000.0,210000.0,0.341,6612.0,11734.0,0.0,1.0
+POL-000211,Employment Practices - Manufacturing,10000.0,110000.0,0.0,2290.0,7388.0,0.0,0.9553
+POL-000212,Fiduciary Liability - Energy,29436.0,677028.0,0.2535,22989.0,37350.0,0.0,1.0
+POL-000213,Employment Practices - Professional Services,13420.0,644160.0,0.3444,5380.0,13201.0,0.0,1.0
+POL-000214,General Liability - Manufacturing,10000.0,110000.0,0.9166,4049.0,8433.0,0.0,1.0
+POL-000215,Fiduciary Liability - Healthcare,10000.0,330000.0,0.8687,4651.0,7296.0,0.0,1.0
+POL-000216,Directors & Officers - Manufacturing,10000.0,180000.0,0.1399,3586.0,8666.0,0.0,1.0
+POL-000217,Errors & Omissions - Real Estate,10000.0,370000.0,0.5055,5734.0,12576.0,0.0,1.0
+POL-000218,Environmental Liability - Retail,10000.0,200000.0,0.3671,6656.0,11310.0,0.0,0.8588
+POL-000219,Crime Insurance - Real Estate,14437.0,606354.0,0.1831,10080.0,15271.0,0.0,1.0
+POL-000220,Auto Liability - Real Estate,10000.0,260000.0,0.6818,6174.0,12328.0,0.0347,1.0
+POL-000221,Workers Compensation - Construction,21760.0,674560.0,0.0,16282.0,28173.0,0.0,1.0
+POL-000222,Marine Cargo - Hospitality,13795.0,634570.0,0.0,7171.0,11444.0,0.1162,1.0
+POL-000223,Cyber Liability - Healthcare,10000.0,440000.0,0.3037,4947.0,9305.0,0.0,0.9448
+POL-000224,Umbrella Coverage - Education,10000.0,340000.0,0.7196,4366.0,9247.0,0.267,1.0
+POL-000225,Cyber Liability - Healthcare,10000.0,350000.0,0.1645,5398.0,9457.0,0.0,1.0
+POL-000226,Cyber Liability - Transportation,10000.0,490000.0,0.7194,2439.0,7843.0,0.0,1.0
+POL-000227,Cyber Liability - Hospitality,10000.0,100000.0,0.5127,3026.0,8735.0,0.0,1.0
+POL-000228,Marine Cargo - Financial Services,10000.0,340000.0,0.0,8832.0,12904.0,0.0,1.0
+POL-000229,Product Liability - Construction,10000.0,310000.0,0.3222,7588.0,12031.0,0.0,1.0
+POL-000230,Directors & Officers - Professional Services,10305.0,195795.0,0.0,5642.0,10582.0,0.0,1.0
+POL-000231,General Liability - Education,12425.0,484575.0,0.3932,8650.0,14605.0,0.2558,1.0
+POL-000232,Product Liability - Healthcare,10000.0,150000.0,0.6392,2874.0,9120.0,0.0,1.0
+POL-000233,Directors & Officers - Manufacturing,10000.0,110000.0,0.0,4283.0,12694.0,0.0,1.0
+POL-000234,Marine Cargo - Hospitality,36205.0,1049945.0,0.6064,23314.0,34928.0,0.0,1.0
+POL-000235,Directors & Officers - Education,19493.0,779720.0,0.9604,18019.0,15989.0,0.0,1.0
+POL-000236,Professional Liability - Healthcare,10000.0,220000.0,0.1277,7615.0,12829.0,0.0,1.0
+POL-000237,Product Liability - Education,10000.0,350000.0,0.8378,4602.0,9000.0,0.0,1.0
+POL-000238,General Liability - Transportation,17788.0,871612.0,0.1021,7147.0,12922.0,0.0017,1.0
+POL-000239,Employment Practices - Energy,11971.0,407014.0,0.5389,4136.0,8937.0,0.1046,0.9041
+POL-000240,Environmental Liability - Technology,10747.0,107470.0,0.882,13360.0,11918.0,0.0,1.0
+POL-000241,General Liability - Technology,16443.0,295974.0,0.0,5583.0,15469.0,0.0,0.7916
+POL-000242,Marine Cargo - Manufacturing,20155.0,624805.0,0.1303,10086.0,16703.0,0.2159,1.0
+POL-000243,Umbrella Coverage - Hospitality,10000.0,350000.0,0.5169,3497.0,8407.0,0.0,0.9584
+POL-000244,Professional Liability - Technology,21037.0,546962.0,0.8938,10265.0,25123.0,0.0,0.5945
+POL-000245,Environmental Liability - Hospitality,13065.0,587925.0,0.5203,3934.0,11813.0,0.0,1.0
+POL-000246,Errors & Omissions - Healthcare,26890.0,860480.0,0.0,18993.0,28048.0,0.0,1.0
+POL-000247,Professional Liability - Professional Services,10000.0,110000.0,0.9372,4290.0,12065.0,0.0,1.0
+POL-000248,Directors & Officers - Manufacturing,10000.0,210000.0,0.7085,6206.0,12663.0,0.0,1.0
+POL-000249,Commercial Property - Retail,10000.0,440000.0,0.1999,3254.0,10806.0,0.0,1.0
+POL-000250,Directors & Officers - Construction,10000.0,440000.0,0.6916,3798.0,9833.0,0.0,1.0
+POL-000251,General Liability - Energy,10135.0,395265.0,0.6803,3605.0,9497.0,0.0,1.0
+POL-000252,Workers Compensation - Energy,10000.0,420000.0,0.5894,3014.0,7599.0,0.0,1.0
+POL-000253,Commercial Property - Construction,10000.0,460000.0,0.7524,11024.0,12265.0,0.0,1.0
+POL-000254,Crime Insurance - Manufacturing,19514.0,585420.0,0.0,16416.0,15129.0,0.0,0.6328
+POL-000255,Directors & Officers - Energy,10000.0,230000.0,0.1012,6067.0,8798.0,0.0,0.9493
+POL-000256,Commercial Property - Real Estate,25896.0,1061736.0,0.4582,18588.0,22833.0,0.0,1.0
+POL-000257,Crime Insurance - Professional Services,10000.0,480000.0,0.0,6063.0,11711.0,0.0,0.6828
+POL-000258,Errors & Omissions - Hospitality,10000.0,170000.0,0.6602,4193.0,11687.0,0.0,1.0
+POL-000259,Crime Insurance - Professional Services,18415.0,865505.0,0.7525,19690.0,18843.0,0.0,1.0
+POL-000260,Cyber Liability - Construction,11346.0,215574.0,0.4741,4415.0,9997.0,0.0,1.0
+POL-000261,Product Liability - Financial Services,10000.0,280000.0,0.8776,5633.0,9888.0,0.2985,1.0
+POL-000262,Crime Insurance - Professional Services,10000.0,360000.0,0.6729,6804.0,9989.0,0.0,1.0
+POL-000263,Directors & Officers - Energy,10000.0,370000.0,0.9576,8214.0,12802.0,0.0,1.0
+POL-000264,Fiduciary Liability - Manufacturing,21508.0,602224.0,0.9642,13481.0,24909.0,0.0,1.0
+POL-000265,Employment Practices - Professional Services,12401.0,223218.0,0.8632,12895.0,14103.0,0.1443,1.0
+POL-000266,Umbrella Coverage - Construction,10000.0,210000.0,0.9276,14002.0,12959.0,0.0,1.0
+POL-000267,Directors & Officers - Healthcare,10000.0,210000.0,0.9932,4343.0,9317.0,0.0,1.0
+POL-000268,Umbrella Coverage - Construction,10000.0,140000.0,0.2988,5696.0,7233.0,0.0,1.0
+POL-000269,Environmental Liability - Construction,10000.0,330000.0,0.7829,5717.0,8694.0,0.0,1.0
+POL-000270,Directors & Officers - Construction,36657.0,1539594.0,0.0,15133.0,37635.0,0.0,1.0
+POL-000271,Fiduciary Liability - Professional Services,10000.0,210000.0,0.0,10866.0,9760.0,0.218,1.0
+POL-000272,Professional Liability - Hospitality,22714.0,953988.0,0.517,11106.0,16518.0,0.0,1.0
+POL-000273,Auto Liability - Energy,10000.0,240000.0,0.2805,7552.0,8221.0,0.0,0.5956
+POL-000274,Employment Practices - Financial Services,10000.0,390000.0,0.4743,7607.0,11554.0,0.0,1.0
+POL-000275,Workers Compensation - Energy,14035.0,589470.0,0.0,8674.0,16176.0,0.0,0.7722
+POL-000276,Umbrella Coverage - Education,10000.0,200000.0,0.342,4789.0,10770.0,0.0,1.0
+POL-000277,Errors & Omissions - Retail,24053.0,914014.0,0.9752,8674.0,23314.0,0.2411,0.5626
+POL-000278,Environmental Liability - Energy,10000.0,200000.0,0.0,3548.0,8171.0,0.0,1.0
+POL-000279,Crime Insurance - Manufacturing,10817.0,508399.0,0.4425,5124.0,8630.0,0.0,0.9195
+POL-000280,Professional Liability - Hospitality,28631.0,973454.0,0.0,10867.0,21716.0,0.0,1.0
+POL-000281,Professional Liability - Healthcare,10000.0,290000.0,0.9654,4409.0,11286.0,0.0,1.0
+POL-000282,Crime Insurance - Construction,10000.0,350000.0,0.8348,8572.0,10009.0,0.0,1.0
+POL-000283,Marine Cargo - Healthcare,10000.0,160000.0,0.1178,4341.0,9344.0,0.0,1.0
+POL-000284,Employment Practices - Retail,12942.0,155304.0,0.3572,5377.0,12419.0,0.1122,1.0
+POL-000285,Environmental Liability - Construction,18335.0,311695.0,0.7758,5726.0,13949.0,0.0,1.0
+POL-000286,Umbrella Coverage - Hospitality,23895.0,406215.0,0.0,10921.0,18350.0,0.0,1.0
+POL-000287,Errors & Omissions - Manufacturing,10000.0,180000.0,0.3417,5997.0,8724.0,0.0,0.5378
+POL-000288,Product Liability - Construction,10000.0,210000.0,0.6391,4371.0,10741.0,0.2895,1.0
+POL-000289,Umbrella Coverage - Energy,14438.0,317636.0,0.6379,6028.0,17609.0,0.2834,1.0
+POL-000290,Directors & Officers - Education,25668.0,1026720.0,0.4362,8514.0,18745.0,0.0,1.0
+POL-000291,Workers Compensation - Manufacturing,13367.0,454478.0,0.2932,8771.0,14690.0,0.0,1.0
+POL-000292,Directors & Officers - Energy,10000.0,270000.0,0.491,11280.0,11340.0,0.0,1.0
+POL-000293,Umbrella Coverage - Technology,10000.0,170000.0,0.0,9422.0,11432.0,0.0,1.0
+POL-000294,General Liability - Transportation,10000.0,240000.0,0.2938,4750.0,10582.0,0.0,1.0
+POL-000295,Crime Insurance - Healthcare,10000.0,410000.0,0.5622,3549.0,8520.0,0.0,1.0
+POL-000296,Environmental Liability - Financial Services,10000.0,410000.0,0.8787,3922.0,12491.0,0.0,1.0
+POL-000297,Umbrella Coverage - Education,17437.0,505673.0,0.2299,10204.0,20408.0,0.0,1.0
+POL-000298,Environmental Liability - Construction,10630.0,350790.0,0.5226,3143.0,7621.0,0.0,0.7044
+POL-000299,Product Liability - Financial Services,10000.0,410000.0,0.0,7239.0,11480.0,0.0,1.0
+POL-000300,Commercial Property - Construction,10000.0,460000.0,0.598,2820.0,8529.0,0.0,1.0
+POL-000301,Fiduciary Liability - Real Estate,10000.0,240000.0,0.947,10986.0,12257.0,0.0,1.0
+POL-000302,Product Liability - Energy,10000.0,440000.0,0.8541,5780.0,12152.0,0.0,1.0
+POL-000303,Directors & Officers - Real Estate,11696.0,222224.0,0.2488,4862.0,8201.0,0.0,1.0
+POL-000304,Commercial Property - Manufacturing,10000.0,260000.0,0.8935,4117.0,7728.0,0.0636,1.0
+POL-000305,Marine Cargo - Real Estate,10000.0,230000.0,0.6147,7770.0,12917.0,0.0,1.0
+POL-000306,Professional Liability - Hospitality,10000.0,160000.0,0.4708,6270.0,12223.0,0.1817,0.6686
+POL-000307,Professional Liability - Hospitality,10000.0,400000.0,0.7957,6919.0,12708.0,0.0,1.0
+POL-000308,Workers Compensation - Retail,10000.0,180000.0,0.8934,6844.0,11387.0,0.0,1.0
+POL-000309,Auto Liability - Healthcare,10000.0,310000.0,0.8385,2878.0,9427.0,0.0,1.0
+POL-000310,General Liability - Healthcare,10000.0,210000.0,0.1378,5897.0,9875.0,0.0,1.0
+POL-000311,Commercial Property - Technology,19588.0,528876.0,0.0,7870.0,20282.0,0.0,1.0
+POL-000312,Errors & Omissions - Real Estate,10000.0,240000.0,0.7505,3318.0,10940.0,0.0,1.0
+POL-000313,Commercial Property - Energy,10000.0,120000.0,0.6253,7262.0,11691.0,0.0,0.8356
+POL-000314,Employment Practices - Education,25161.0,402576.0,0.9014,17461.0,28934.0,0.0,1.0
+POL-000315,Cyber Liability - Hospitality,33334.0,533344.0,0.7448,12234.0,28752.0,0.0,1.0
+POL-000316,Fiduciary Liability - Professional Services,18225.0,692550.0,0.6021,17654.0,19150.0,0.0,1.0
+POL-000317,Commercial Property - Financial Services,43178.0,1683942.0,0.5759,21236.0,51621.0,0.0,1.0
+POL-000318,Umbrella Coverage - Real Estate,11478.0,470598.0,0.0,6892.0,11213.0,0.0,1.0
+POL-000319,Commercial Property - Professional Services,10000.0,200000.0,0.8996,7683.0,11945.0,0.0,1.0
+POL-000320,Fiduciary Liability - Education,10000.0,300000.0,0.4928,11814.0,11000.0,0.0,1.0
+POL-000321,Product Liability - Education,13740.0,604560.0,0.0,10512.0,11608.0,0.0067,1.0
+POL-000322,Workers Compensation - Financial Services,12242.0,391744.0,0.6889,11117.0,10273.0,0.0,1.0
+POL-000323,Marine Cargo - Education,10000.0,250000.0,0.6745,4050.0,11398.0,0.0,1.0
+POL-000324,Marine Cargo - Transportation,10000.0,250000.0,0.6567,5153.0,10798.0,0.0,1.0
+POL-000325,Umbrella Coverage - Construction,10000.0,470000.0,0.0,3156.0,9174.0,0.0,1.0
+POL-000326,Marine Cargo - Energy,13292.0,465220.0,0.0,5907.0,9861.0,0.0,1.0
+POL-000327,Professional Liability - Professional Services,10000.0,280000.0,0.0,2282.0,7363.0,0.1361,1.0
+POL-000328,Cyber Liability - Financial Services,10000.0,310000.0,0.4617,3254.0,7922.0,0.0,1.0
+POL-000329,Professional Liability - Professional Services,10000.0,110000.0,0.1761,6950.0,10641.0,0.0,1.0
+POL-000330,Environmental Liability - Education,10000.0,450000.0,0.7637,6093.0,8719.0,0.2692,1.0
+POL-000331,Marine Cargo - Energy,19470.0,233640.0,0.1603,16039.0,25022.0,0.0,0.6928
+POL-000332,General Liability - Real Estate,10000.0,180000.0,0.5222,6748.0,8611.0,0.2919,1.0
+POL-000333,Professional Liability - Transportation,10000.0,410000.0,0.3694,6953.0,8395.0,0.0,1.0
+POL-000334,Cyber Liability - Retail,10000.0,160000.0,0.0,13914.0,11660.0,0.0,0.9147
+POL-000335,Errors & Omissions - Professional Services,10000.0,290000.0,0.3733,6981.0,8870.0,0.0,1.0
+POL-000336,Crime Insurance - Hospitality,10037.0,421554.0,0.4767,5183.0,9786.0,0.0,1.0
+POL-000337,Crime Insurance - Hospitality,10277.0,441911.0,0.0,4793.0,12678.0,0.0,1.0
+POL-000338,Crime Insurance - Professional Services,10000.0,290000.0,0.0,4242.0,9168.0,0.0,1.0
+POL-000339,Auto Liability - Transportation,10000.0,330000.0,0.6803,3760.0,8378.0,0.0,0.7854
+POL-000340,Employment Practices - Retail,10000.0,210000.0,0.2646,8019.0,11954.0,0.0,1.0
+POL-000341,Auto Liability - Financial Services,19871.0,476904.0,0.6011,8875.0,23985.0,0.0,1.0
+POL-000342,Fiduciary Liability - Retail,10000.0,440000.0,0.3369,4321.0,7003.0,0.0,1.0
+POL-000343,Product Liability - Construction,10000.0,130000.0,0.9287,2773.0,7240.0,0.0,1.0
+POL-000344,Marine Cargo - Retail,10000.0,280000.0,0.239,5346.0,9923.0,0.0,1.0
+POL-000345,Environmental Liability - Technology,10000.0,300000.0,0.9195,3219.0,10059.0,0.1653,1.0
+POL-000346,Product Liability - Manufacturing,10000.0,410000.0,0.294,5493.0,9016.0,0.0,1.0
+POL-000347,Errors & Omissions - Professional Services,19923.0,498075.0,0.2129,13236.0,23183.0,0.0,1.0
+POL-000348,Product Liability - Financial Services,10000.0,120000.0,0.8442,3995.0,10148.0,0.0,0.9807
+POL-000349,Crime Insurance - Transportation,10000.0,340000.0,0.3858,7904.0,12088.0,0.0,1.0
+POL-000350,Errors & Omissions - Construction,10000.0,480000.0,0.7444,7821.0,11237.0,0.0,1.0
+POL-000351,Professional Liability - Transportation,10000.0,230000.0,0.0,5662.0,12612.0,0.0,0.5462
+POL-000352,Professional Liability - Professional Services,10000.0,200000.0,0.5039,3768.0,12479.0,0.2714,1.0
+POL-000353,Professional Liability - Hospitality,10000.0,140000.0,0.0,7561.0,11705.0,0.0,1.0
+POL-000354,Marine Cargo - Technology,10000.0,450000.0,0.0,3630.0,8883.0,0.0554,1.0
+POL-000355,Auto Liability - Construction,10000.0,210000.0,0.3699,3868.0,10576.0,0.164,1.0
+POL-000356,Employment Practices - Real Estate,29519.0,1062684.0,0.0,19813.0,35204.0,0.0,1.0
+POL-000357,Auto Liability - Construction,10000.0,330000.0,0.2068,4211.0,12883.0,0.0,1.0
+POL-000358,Employment Practices - Healthcare,10000.0,360000.0,0.1929,3362.0,8035.0,0.0,1.0
+POL-000359,Umbrella Coverage - Energy,10000.0,140000.0,0.5712,4401.0,8309.0,0.2066,1.0
+POL-000360,Crime Insurance - Manufacturing,10000.0,130000.0,0.0,3772.0,11763.0,0.0,1.0
+POL-000361,Product Liability - Manufacturing,13099.0,419168.0,0.2256,8392.0,13700.0,0.0,1.0
+POL-000362,Employment Practices - Financial Services,10000.0,370000.0,0.4787,4506.0,10610.0,0.0,1.0
+POL-000363,General Liability - Technology,11540.0,496220.0,0.3152,3692.0,11625.0,0.0,1.0
+POL-000364,Cyber Liability - Construction,10000.0,370000.0,0.0,3459.0,7280.0,0.0,1.0
+POL-000365,Workers Compensation - Construction,30049.0,1081764.0,0.4557,15338.0,24311.0,0.1258,1.0
+POL-000366,Environmental Liability - Technology,10000.0,320000.0,0.5522,4420.0,11388.0,0.0,1.0
+POL-000367,Workers Compensation - Real Estate,22448.0,583648.0,0.5782,14718.0,24837.0,0.0,0.9165
+POL-000368,Product Liability - Transportation,23534.0,1011962.0,0.4411,18744.0,29394.0,0.0,1.0
+POL-000369,Directors & Officers - Hospitality,10000.0,110000.0,0.1057,5895.0,12870.0,0.0,1.0
+POL-000370,Product Liability - Transportation,13772.0,578424.0,0.0,5261.0,12947.0,0.0,0.8018
+POL-000371,Marine Cargo - Manufacturing,10000.0,170000.0,0.8984,6347.0,9519.0,0.0,0.7827
+POL-000372,Crime Insurance - Energy,10000.0,410000.0,0.7214,2902.0,9043.0,0.1007,0.6175
+POL-000373,Directors & Officers - Retail,10000.0,200000.0,0.3499,2781.0,7215.0,0.0,0.929
+POL-000374,Errors & Omissions - Hospitality,10000.0,470000.0,0.3823,3782.0,8487.0,0.0,0.5309
+POL-000375,Errors & Omissions - Education,26214.0,393210.0,0.275,7239.0,19815.0,0.0,1.0
+POL-000376,Cyber Liability - Retail,10419.0,135447.0,0.2739,3157.0,7609.0,0.0,1.0
+POL-000377,Marine Cargo - Construction,10000.0,230000.0,0.5769,4957.0,7968.0,0.0,1.0
+POL-000378,Cyber Liability - Energy,10000.0,200000.0,0.4676,7946.0,11078.0,0.0,1.0
+POL-000379,Environmental Liability - Education,10000.0,450000.0,0.0,4079.0,8783.0,0.0,1.0
+POL-000380,Auto Liability - Construction,13953.0,502308.0,0.0,7790.0,13090.0,0.0,1.0
+POL-000381,Environmental Liability - Professional Services,15321.0,674124.0,0.5209,7732.0,16418.0,0.0,1.0
+POL-000382,Fiduciary Liability - Real Estate,32414.0,1523458.0,0.8409,10268.0,33506.0,0.0,0.945
+POL-000383,Employment Practices - Manufacturing,19233.0,788553.0,0.5605,4778.0,14167.0,0.0,0.5759
+POL-000384,Errors & Omissions - Manufacturing,12488.0,586936.0,0.1049,3127.0,8751.0,0.1392,1.0
+POL-000385,Commercial Property - Transportation,10000.0,120000.0,0.6454,12907.0,12096.0,0.0,1.0
+POL-000386,General Liability - Professional Services,13234.0,304382.0,0.1123,3083.0,9911.0,0.0,1.0
+POL-000387,Employment Practices - Construction,10000.0,360000.0,0.0,3875.0,7302.0,0.0,1.0
+POL-000388,Umbrella Coverage - Retail,10000.0,340000.0,0.9255,9980.0,9439.0,0.0,1.0
+POL-000389,Environmental Liability - Construction,10000.0,430000.0,0.6231,2834.0,8521.0,0.0,1.0
+POL-000390,Workers Compensation - Real Estate,15093.0,150930.0,0.3912,7250.0,16587.0,0.0283,1.0
+POL-000391,Crime Insurance - Professional Services,10000.0,260000.0,0.8018,8141.0,7709.0,0.0,1.0
+POL-000392,Product Liability - Real Estate,10000.0,420000.0,0.0,6224.0,11941.0,0.0,1.0
+POL-000393,General Liability - Retail,10000.0,130000.0,0.187,3850.0,8061.0,0.0,1.0
+POL-000394,Workers Compensation - Construction,10000.0,330000.0,0.0,4131.0,8961.0,0.0,1.0
+POL-000395,Environmental Liability - Healthcare,22052.0,793872.0,0.6154,8858.0,18833.0,0.0,0.8902
+POL-000396,Environmental Liability - Professional Services,10000.0,400000.0,0.5428,4598.0,11779.0,0.0,1.0
+POL-000397,Workers Compensation - Hospitality,10000.0,400000.0,0.8492,4198.0,12852.0,0.0887,1.0
+POL-000398,General Liability - Education,10000.0,200000.0,0.6387,7541.0,10917.0,0.0,0.9468
+POL-000399,Marine Cargo - Education,16835.0,387205.0,0.0,11474.0,17135.0,0.0,1.0
+POL-000400,Product Liability - Energy,13655.0,655440.0,0.9376,6763.0,15097.0,0.0,1.0
+POL-000401,General Liability - Professional Services,10000.0,420000.0,0.1691,7593.0,7996.0,0.0342,1.0
+POL-000402,Environmental Liability - Transportation,15954.0,781746.0,0.6526,7830.0,17068.0,0.0,1.0
+POL-000403,Marine Cargo - Financial Services,10000.0,170000.0,0.5727,3212.0,7667.0,0.2027,0.81
+POL-000404,Product Liability - Hospitality,10000.0,180000.0,0.4273,6278.0,7591.0,0.0,1.0
+POL-000405,Errors & Omissions - Education,10000.0,160000.0,0.0,4643.0,10350.0,0.0,1.0
+POL-000406,Fiduciary Liability - Hospitality,10000.0,280000.0,0.2807,5923.0,8890.0,0.0,1.0
+POL-000407,Crime Insurance - Real Estate,10000.0,490000.0,0.4547,5180.0,10620.0,0.0,1.0
+POL-000408,Fiduciary Liability - Energy,19249.0,866205.0,0.8073,13387.0,20611.0,0.068,1.0
+POL-000409,Directors & Officers - Technology,10000.0,120000.0,0.9122,4435.0,9299.0,0.2461,1.0
+POL-000410,General Liability - Construction,25491.0,611784.0,0.5992,18705.0,30476.0,0.0,1.0
+POL-000411,Crime Insurance - Real Estate,10000.0,350000.0,0.2664,4454.0,7357.0,0.0,1.0
+POL-000412,Marine Cargo - Hospitality,11236.0,146068.0,0.247,4141.0,9108.0,0.1193,1.0
+POL-000413,Workers Compensation - Healthcare,17920.0,268800.0,0.1558,7005.0,13309.0,0.0,1.0
+POL-000414,Environmental Liability - Retail,10000.0,110000.0,0.1397,4527.0,8111.0,0.2838,1.0
+POL-000415,Professional Liability - Manufacturing,10000.0,240000.0,0.0,3964.0,11105.0,0.0,1.0
+POL-000416,General Liability - Education,10000.0,100000.0,0.6776,4411.0,9464.0,0.1006,1.0
+POL-000417,General Liability - Healthcare,10000.0,480000.0,0.5414,8087.0,8017.0,0.0,1.0
+POL-000418,Environmental Liability - Technology,11106.0,255438.0,0.4933,7622.0,11957.0,0.0,1.0
+POL-000419,Fiduciary Liability - Financial Services,10000.0,350000.0,0.651,4431.0,7100.0,0.0,1.0
+POL-000420,Commercial Property - Healthcare,30619.0,918570.0,0.2631,21885.0,39018.0,0.0,1.0
+POL-000421,Fiduciary Liability - Real Estate,10000.0,350000.0,0.9947,3735.0,7066.0,0.0,0.7045
+POL-000422,Product Liability - Real Estate,10000.0,220000.0,0.7307,4634.0,10534.0,0.0,1.0
+POL-000423,Marine Cargo - Real Estate,10000.0,120000.0,0.0,2705.0,8527.0,0.0,1.0
+POL-000424,Directors & Officers - Energy,10000.0,410000.0,0.6491,8247.0,9929.0,0.0,1.0
+POL-000425,Auto Liability - Technology,10000.0,390000.0,0.6263,6180.0,12648.0,0.1877,1.0
+POL-000426,Environmental Liability - Transportation,10000.0,300000.0,0.0,9246.0,8177.0,0.0,1.0
+POL-000427,General Liability - Healthcare,10682.0,224322.0,0.3947,5258.0,8532.0,0.0,1.0
+POL-000428,Environmental Liability - Financial Services,19921.0,657393.0,0.8484,9784.0,16064.0,0.0,1.0
+POL-000429,Professional Liability - Construction,20091.0,502275.0,0.0,7228.0,17786.0,0.0,1.0
+POL-000430,Directors & Officers - Real Estate,10000.0,360000.0,0.0,3787.0,12315.0,0.0,1.0
+POL-000431,Auto Liability - Transportation,10000.0,120000.0,0.1008,9993.0,12419.0,0.0,1.0
+POL-000432,Employment Practices - Transportation,17820.0,196020.0,0.7124,13943.0,22435.0,0.1158,1.0
+POL-000433,Directors & Officers - Real Estate,10000.0,230000.0,0.2642,7070.0,12791.0,0.0,1.0
+POL-000434,Workers Compensation - Technology,10000.0,180000.0,0.6725,9029.0,9389.0,0.0,1.0
+POL-000435,Auto Liability - Construction,10000.0,400000.0,0.6919,11868.0,10849.0,0.0,1.0
+POL-000436,Workers Compensation - Transportation,17389.0,226057.0,0.5371,11587.0,17868.0,0.0,1.0
+POL-000437,Product Liability - Transportation,10000.0,360000.0,0.3192,6967.0,8836.0,0.1336,0.8413
+POL-000438,Marine Cargo - Education,10000.0,420000.0,0.0,3130.0,8877.0,0.0,1.0
+POL-000439,Professional Liability - Financial Services,11676.0,186816.0,0.7457,5215.0,11504.0,0.2509,1.0
+POL-000440,General Liability - Construction,10000.0,330000.0,0.5295,7913.0,11758.0,0.0,1.0
+POL-000441,Fiduciary Liability - Manufacturing,10000.0,340000.0,0.3935,4789.0,7425.0,0.0,1.0
+POL-000442,Fiduciary Liability - Energy,10000.0,150000.0,0.0,6975.0,10495.0,0.0,0.6278
+POL-000443,Fiduciary Liability - Energy,10000.0,280000.0,0.2097,8530.0,9495.0,0.0,1.0
+POL-000444,Auto Liability - Transportation,10000.0,310000.0,0.4696,7634.0,11905.0,0.0,0.6384
+POL-000445,Marine Cargo - Technology,10000.0,390000.0,0.8611,7600.0,8557.0,0.0,1.0
+POL-000446,Umbrella Coverage - Energy,11571.0,161994.0,0.5617,6043.0,10053.0,0.0,1.0
+POL-000447,Marine Cargo - Manufacturing,13794.0,303468.0,0.1657,6227.0,15813.0,0.0,1.0
+POL-000448,Fiduciary Liability - Technology,10000.0,120000.0,0.1351,4081.0,9350.0,0.0,1.0
+POL-000449,Umbrella Coverage - Manufacturing,10000.0,290000.0,0.0,5940.0,11527.0,0.0,1.0
+POL-000450,Errors & Omissions - Retail,10000.0,310000.0,0.0,3123.0,8955.0,0.2712,0.9959
+POL-000451,Product Liability - Manufacturing,10000.0,170000.0,0.1553,3966.0,8343.0,0.0,1.0
+POL-000452,Workers Compensation - Energy,10000.0,310000.0,0.0,6302.0,9035.0,0.0,1.0
+POL-000453,Crime Insurance - Transportation,10000.0,140000.0,0.9185,4215.0,8140.0,0.2866,1.0
+POL-000454,Directors & Officers - Professional Services,10000.0,270000.0,0.2911,3854.0,7693.0,0.2409,1.0
+POL-000455,Directors & Officers - Real Estate,17449.0,837552.0,0.5009,6955.0,18414.0,0.0,1.0
+POL-000456,Product Liability - Energy,10000.0,350000.0,0.5923,3501.0,7524.0,0.0822,1.0
+POL-000457,Employment Practices - Education,10000.0,170000.0,0.953,2695.0,7847.0,0.0,1.0
+POL-000458,Fiduciary Liability - Hospitality,10000.0,400000.0,0.6699,5803.0,9701.0,0.0,1.0
+POL-000459,Errors & Omissions - Real Estate,10000.0,360000.0,0.0,6166.0,10715.0,0.0,1.0
+POL-000460,Commercial Property - Hospitality,20934.0,1004832.0,0.608,13461.0,26372.0,0.0,1.0
+POL-000461,Fiduciary Liability - Education,10000.0,140000.0,0.0,2808.0,9057.0,0.0,1.0
+POL-000462,Umbrella Coverage - Energy,11132.0,378488.0,0.4481,7072.0,8330.0,0.2732,0.7419
+POL-000463,Fiduciary Liability - Transportation,10948.0,175168.0,0.0,4675.0,9015.0,0.0,1.0
+POL-000464,Environmental Liability - Manufacturing,10000.0,170000.0,0.9248,5415.0,8967.0,0.0,1.0
+POL-000465,Cyber Liability - Transportation,16037.0,176407.0,0.5185,8952.0,13409.0,0.0,1.0
+POL-000466,Employment Practices - Manufacturing,10000.0,270000.0,0.4165,7534.0,12457.0,0.0,1.0
+POL-000467,Errors & Omissions - Manufacturing,10000.0,410000.0,0.0,6680.0,10739.0,0.0,1.0
+POL-000468,Commercial Property - Energy,16713.0,434538.0,0.5053,10639.0,19209.0,0.2248,1.0
+POL-000469,Umbrella Coverage - Real Estate,10000.0,250000.0,0.5782,5832.0,9374.0,0.0,1.0
+POL-000470,Commercial Property - Transportation,10000.0,370000.0,0.5599,6806.0,9572.0,0.0,1.0
+POL-000471,Commercial Property - Professional Services,12619.0,593093.0,0.7308,6488.0,15311.0,0.0,1.0
+POL-000472,Environmental Liability - Construction,10613.0,148582.0,0.8342,5496.0,11232.0,0.0,1.0
+POL-000473,Errors & Omissions - Retail,10000.0,430000.0,0.4873,4108.0,7992.0,0.0,1.0
+POL-000474,Commercial Property - Hospitality,10000.0,110000.0,0.6038,5759.0,12147.0,0.0,1.0
+POL-000475,Employment Practices - Financial Services,10000.0,120000.0,0.2092,4635.0,8816.0,0.0,1.0
+POL-000476,Umbrella Coverage - Retail,10000.0,340000.0,0.0,6874.0,11365.0,0.0,1.0
+POL-000477,Workers Compensation - Education,22308.0,646932.0,0.401,14037.0,22566.0,0.0255,1.0
+POL-000478,Fiduciary Liability - Financial Services,27865.0,1086735.0,0.0,24990.0,21793.0,0.0,1.0
+POL-000479,Umbrella Coverage - Financial Services,10000.0,220000.0,0.0,7330.0,7245.0,0.0974,1.0
+POL-000480,Directors & Officers - Transportation,10000.0,170000.0,0.5118,5911.0,9852.0,0.0,1.0
+POL-000481,Umbrella Coverage - Education,13318.0,332950.0,0.0,6014.0,13048.0,0.0,1.0
+POL-000482,Crime Insurance - Real Estate,10000.0,270000.0,0.0,2709.0,8574.0,0.0,1.0
+POL-000483,Product Liability - Technology,10000.0,140000.0,0.1895,7980.0,11599.0,0.0,1.0
+POL-000484,Professional Liability - Energy,10000.0,210000.0,0.5101,4083.0,9892.0,0.0,1.0
+POL-000485,Directors & Officers - Energy,15086.0,512924.0,0.3248,7157.0,13667.0,0.0,0.508
+POL-000486,Employment Practices - Technology,10000.0,250000.0,0.1717,5884.0,11098.0,0.1745,1.0
+POL-000487,Crime Insurance - Retail,10000.0,380000.0,0.3846,6854.0,12069.0,0.0,1.0
+POL-000488,Crime Insurance - Construction,10000.0,400000.0,0.3032,9234.0,10699.0,0.0,0.9923
+POL-000489,Professional Liability - Real Estate,10000.0,490000.0,0.0,3596.0,11851.0,0.0,1.0
+POL-000490,Commercial Property - Professional Services,10258.0,307740.0,0.6711,13076.0,11003.0,0.1336,1.0
+POL-000491,Umbrella Coverage - Education,10000.0,230000.0,0.7888,7787.0,12576.0,0.0,0.6936
+POL-000492,Workers Compensation - Hospitality,10000.0,220000.0,0.0,7497.0,10856.0,0.0,1.0
+POL-000493,Workers Compensation - Energy,10000.0,470000.0,0.3936,6267.0,11537.0,0.0,1.0
+POL-000494,Umbrella Coverage - Professional Services,10000.0,190000.0,0.4324,12925.0,10982.0,0.0,1.0
+POL-000495,Product Liability - Real Estate,12476.0,249520.0,0.0,4887.0,9714.0,0.0,1.0
+POL-000496,Errors & Omissions - Technology,10000.0,440000.0,0.4237,4877.0,10216.0,0.0,1.0
+POL-000497,Fiduciary Liability - Construction,14163.0,623172.0,0.0,9684.0,13541.0,0.0,1.0
+POL-000498,Umbrella Coverage - Real Estate,17790.0,284640.0,0.8404,7905.0,15776.0,0.0,1.0
+POL-000499,Environmental Liability - Technology,10000.0,380000.0,0.0,6054.0,8208.0,0.0,1.0
+POL-000500,Marine Cargo - Hospitality,10000.0,280000.0,0.1472,4275.0,9701.0,0.0,1.0
+POL-000501,Commercial Property - Professional Services,10000.0,400000.0,0.1424,3314.0,7116.0,0.0,1.0
+POL-000502,Workers Compensation - Construction,10143.0,324576.0,0.6486,7335.0,10559.0,0.0,1.0
+POL-000503,Auto Liability - Manufacturing,10000.0,470000.0,0.9379,4792.0,7303.0,0.0,1.0
+POL-000504,Crime Insurance - Financial Services,24818.0,1191264.0,0.0,17546.0,27930.0,0.0,1.0
+POL-000505,Auto Liability - Financial Services,32255.0,806375.0,0.4125,25617.0,37948.0,0.0,1.0
+POL-000506,Umbrella Coverage - Hospitality,10000.0,470000.0,0.1216,6117.0,10204.0,0.0,1.0
+POL-000507,Product Liability - Education,10728.0,139464.0,0.2163,2550.0,7881.0,0.0,0.6477
+POL-000508,Umbrella Coverage - Energy,10000.0,360000.0,0.8667,13663.0,11903.0,0.0719,0.6679
+POL-000509,Workers Compensation - Financial Services,10000.0,380000.0,0.7755,6670.0,8415.0,0.1539,1.0
+POL-000510,Errors & Omissions - Professional Services,18057.0,794508.0,0.6123,12943.0,22043.0,0.0,0.729
+POL-000511,Crime Insurance - Energy,10000.0,480000.0,0.0,5585.0,8485.0,0.0,1.0
+POL-000512,Employment Practices - Technology,11610.0,359910.0,0.3461,9606.0,13257.0,0.0,1.0
+POL-000513,Auto Liability - Professional Services,10000.0,100000.0,0.5627,6496.0,11676.0,0.0,1.0
+POL-000514,Auto Liability - Healthcare,10000.0,340000.0,0.7092,4399.0,7384.0,0.0,1.0
+POL-000515,Fiduciary Liability - Financial Services,10000.0,180000.0,0.958,3264.0,7435.0,0.0,1.0
+POL-000516,Cyber Liability - Hospitality,19667.0,413007.0,0.2922,7204.0,18618.0,0.0,1.0
+POL-000517,Cyber Liability - Transportation,10000.0,300000.0,0.8725,6938.0,12069.0,0.0,0.8508
+POL-000518,Auto Liability - Construction,10000.0,190000.0,0.8796,10932.0,9665.0,0.0,1.0
+POL-000519,Directors & Officers - Construction,10000.0,310000.0,0.4571,2884.0,9587.0,0.0,1.0
+POL-000520,Fiduciary Liability - Real Estate,10000.0,160000.0,0.743,8938.0,9667.0,0.0,1.0
+POL-000521,Crime Insurance - Construction,10000.0,280000.0,0.935,4180.0,12206.0,0.0,1.0
+POL-000522,Product Liability - Construction,10000.0,140000.0,0.8509,5057.0,10464.0,0.0,0.8195
+POL-000523,Directors & Officers - Retail,10000.0,310000.0,0.7225,4022.0,11770.0,0.2631,1.0
+POL-000524,Auto Liability - Education,10000.0,460000.0,0.2162,4882.0,11453.0,0.0,1.0
+POL-000525,Marine Cargo - Hospitality,19105.0,917040.0,0.5563,12821.0,19932.0,0.131,1.0
+POL-000526,Professional Liability - Construction,10000.0,360000.0,0.0,3450.0,7449.0,0.0,0.5459
+POL-000527,Crime Insurance - Technology,10000.0,310000.0,0.7911,4432.0,11510.0,0.0193,1.0
+POL-000528,Umbrella Coverage - Retail,17359.0,763796.0,0.8058,10108.0,22013.0,0.0,1.0
+POL-000529,Commercial Property - Healthcare,10000.0,370000.0,0.7438,3013.0,8608.0,0.0,0.7988
+POL-000530,Cyber Liability - Transportation,10000.0,490000.0,0.8824,6042.0,11420.0,0.2813,1.0
+POL-000531,Commercial Property - Retail,10000.0,200000.0,0.1225,6141.0,11324.0,0.0,1.0
+POL-000532,Auto Liability - Hospitality,20149.0,805960.0,0.8827,11133.0,16394.0,0.0,0.7627
+POL-000533,Product Liability - Retail,10000.0,330000.0,0.1239,6074.0,11411.0,0.0,1.0
+POL-000534,Marine Cargo - Hospitality,10000.0,240000.0,0.2169,7575.0,11057.0,0.0,1.0
+POL-000535,Product Liability - Healthcare,10000.0,410000.0,0.6943,5914.0,11855.0,0.0,1.0
+POL-000536,Commercial Property - Manufacturing,15934.0,430218.0,0.9585,8025.0,13160.0,0.0,1.0
+POL-000537,Environmental Liability - Hospitality,10000.0,460000.0,0.0,5012.0,8333.0,0.0,1.0
+POL-000538,Crime Insurance - Energy,10000.0,240000.0,0.0,6685.0,9960.0,0.0007,1.0
+POL-000539,Auto Liability - Hospitality,10000.0,450000.0,0.9526,3204.0,8233.0,0.0,1.0
+POL-000540,Employment Practices - Manufacturing,10000.0,280000.0,0.8365,4560.0,9014.0,0.0,0.7117
+POL-000541,Professional Liability - Education,13370.0,414470.0,0.3132,9431.0,10682.0,0.0,1.0
+POL-000542,Employment Practices - Real Estate,11158.0,111580.0,0.255,3809.0,10695.0,0.0,1.0
+POL-000543,General Liability - Construction,10000.0,370000.0,0.2186,4798.0,12322.0,0.0,1.0
+POL-000544,Cyber Liability - Professional Services,10000.0,290000.0,0.1705,9653.0,10440.0,0.0,1.0
+POL-000545,Umbrella Coverage - Energy,10000.0,450000.0,0.1033,3399.0,7975.0,0.0,1.0
+POL-000546,Cyber Liability - Technology,46968.0,1315104.0,0.9083,38351.0,59238.0,0.0139,1.0
+POL-000547,Umbrella Coverage - Construction,10000.0,360000.0,0.0,7721.0,12494.0,0.2932,1.0
+POL-000548,Commercial Property - Healthcare,10000.0,140000.0,0.8344,8074.0,9269.0,0.0,1.0
+POL-000549,Auto Liability - Healthcare,10000.0,120000.0,0.2083,5228.0,10484.0,0.0,1.0
+POL-000550,Employment Practices - Hospitality,14587.0,568893.0,0.4251,13905.0,15788.0,0.0,1.0
+POL-000551,Umbrella Coverage - Energy,10000.0,410000.0,0.8979,5224.0,9465.0,0.0,0.5468
+POL-000552,Fiduciary Liability - Professional Services,21071.0,927124.0,0.2904,12085.0,24055.0,0.2879,1.0
+POL-000553,Auto Liability - Healthcare,23770.0,356550.0,0.118,12682.0,25005.0,0.1268,1.0
+POL-000554,Workers Compensation - Retail,10000.0,390000.0,0.8318,4156.0,10530.0,0.0,1.0
+POL-000555,Umbrella Coverage - Retail,12121.0,436356.0,0.5391,4421.0,9970.0,0.0,1.0
+POL-000556,Commercial Property - Manufacturing,10000.0,320000.0,0.0,6934.0,11804.0,0.0,1.0
+POL-000557,Umbrella Coverage - Manufacturing,10000.0,460000.0,0.957,5274.0,10198.0,0.1127,0.8115
+POL-000558,Auto Liability - Hospitality,10000.0,410000.0,0.2481,5512.0,9437.0,0.0,1.0
+POL-000559,Crime Insurance - Hospitality,12638.0,176932.0,0.0,4049.0,10171.0,0.0,1.0
+POL-000560,Errors & Omissions - Professional Services,10000.0,340000.0,0.0,2983.0,7471.0,0.0,1.0
+POL-000561,Cyber Liability - Education,10000.0,190000.0,0.47,9579.0,8405.0,0.0,1.0
+POL-000562,General Liability - Transportation,12771.0,127710.0,0.8429,6199.0,10063.0,0.0,0.8113
+POL-000563,Umbrella Coverage - Technology,20972.0,880824.0,0.9524,9769.0,19795.0,0.0,1.0
+POL-000564,Professional Liability - Hospitality,10000.0,470000.0,0.0,7307.0,11747.0,0.0,1.0
+POL-000565,Errors & Omissions - Retail,50683.0,1773905.0,0.9643,26041.0,36834.0,0.0,1.0
+POL-000566,Marine Cargo - Retail,19342.0,812364.0,0.5878,6206.0,18872.0,0.0,1.0
+POL-000567,Umbrella Coverage - Financial Services,16461.0,510291.0,0.0,4544.0,13626.0,0.0,1.0
+POL-000568,General Liability - Financial Services,10000.0,200000.0,0.2075,4106.0,10733.0,0.0,1.0
+POL-000569,Professional Liability - Technology,16960.0,339200.0,0.1006,13129.0,21672.0,0.1343,0.508
+POL-000570,General Liability - Professional Services,11627.0,279048.0,0.3103,7375.0,12598.0,0.0,0.9333
+POL-000571,Umbrella Coverage - Retail,10000.0,160000.0,0.783,4777.0,7634.0,0.0,1.0
+POL-000572,Commercial Property - Hospitality,10000.0,310000.0,0.8634,4939.0,9957.0,0.0,1.0
+POL-000573,General Liability - Energy,10000.0,320000.0,0.8146,3399.0,9918.0,0.0,1.0
+POL-000574,Errors & Omissions - Hospitality,10000.0,160000.0,0.2894,4634.0,11137.0,0.0895,1.0
+POL-000575,Errors & Omissions - Construction,10000.0,290000.0,0.7579,2946.0,7459.0,0.0,1.0
+POL-000576,Marine Cargo - Manufacturing,10000.0,470000.0,0.0,6586.0,10500.0,0.0,1.0
+POL-000577,Crime Insurance - Hospitality,10000.0,210000.0,0.5673,6404.0,8406.0,0.0,1.0
+POL-000578,Errors & Omissions - Construction,10000.0,310000.0,0.7322,4447.0,10953.0,0.0,0.5568
+POL-000579,Workers Compensation - Education,10000.0,220000.0,0.3562,4774.0,9255.0,0.0054,0.7052
+POL-000580,General Liability - Financial Services,24698.0,864430.0,0.0,8308.0,24199.0,0.0,1.0
+POL-000581,Marine Cargo - Technology,10000.0,490000.0,0.7054,4037.0,8040.0,0.0,1.0
+POL-000582,Umbrella Coverage - Education,10000.0,490000.0,0.5441,13353.0,12539.0,0.0,0.725
+POL-000583,Auto Liability - Healthcare,35155.0,773410.0,0.3514,21196.0,32400.0,0.2647,1.0
+POL-000584,General Liability - Technology,14910.0,566580.0,0.5492,4527.0,11422.0,0.108,0.6284
+POL-000585,Professional Liability - Retail,10000.0,490000.0,0.6748,2647.0,7847.0,0.0,1.0
+POL-000586,Marine Cargo - Real Estate,10000.0,450000.0,0.3364,5725.0,11603.0,0.0,1.0
+POL-000587,Professional Liability - Hospitality,10000.0,190000.0,0.0,3876.0,7629.0,0.0,0.8903
+POL-000588,Marine Cargo - Transportation,12874.0,218858.0,0.1952,16539.0,13864.0,0.0,1.0
+POL-000589,Marine Cargo - Financial Services,10000.0,160000.0,0.8588,7026.0,10865.0,0.0,1.0
+POL-000590,Fiduciary Liability - Technology,14882.0,461342.0,0.7812,9800.0,15834.0,0.0,0.7319
+POL-000591,Marine Cargo - Education,10000.0,310000.0,0.6971,4184.0,12017.0,0.0,1.0
+POL-000592,Auto Liability - Technology,10000.0,430000.0,0.9833,4211.0,7584.0,0.0,1.0
+POL-000593,General Liability - Manufacturing,11905.0,404770.0,0.0,6142.0,12199.0,0.1152,1.0
+POL-000594,Directors & Officers - Manufacturing,21269.0,574263.0,0.0,18483.0,20659.0,0.0,1.0
+POL-000595,Cyber Liability - Technology,10000.0,130000.0,0.3804,5779.0,11697.0,0.0,1.0
+POL-000596,Product Liability - Retail,14582.0,364550.0,0.5734,8809.0,17283.0,0.0,1.0
+POL-000597,Auto Liability - Manufacturing,10000.0,330000.0,0.1264,5549.0,10708.0,0.0,0.5967
+POL-000598,Commercial Property - Energy,10000.0,260000.0,0.1474,3722.0,7225.0,0.0,1.0
+POL-000599,Marine Cargo - Transportation,10000.0,280000.0,0.3227,6846.0,10871.0,0.0,0.6368
+POL-000600,Errors & Omissions - Transportation,10000.0,330000.0,0.1066,9953.0,10109.0,0.0,1.0
+POL-000601,Professional Liability - Energy,12784.0,460224.0,0.5192,5203.0,10791.0,0.0,1.0
+POL-000602,Crime Insurance - Transportation,10000.0,300000.0,0.0,7405.0,10984.0,0.0,1.0
+POL-000603,Environmental Liability - Real Estate,13459.0,646032.0,0.0,4439.0,14270.0,0.0,1.0
+POL-000604,Product Liability - Healthcare,11538.0,565362.0,0.8499,6518.0,11031.0,0.0,0.7215
+POL-000605,Fiduciary Liability - Education,10000.0,440000.0,0.8942,2662.0,8221.0,0.0,1.0
+POL-000606,Product Liability - Financial Services,10000.0,300000.0,0.0,4682.0,7286.0,0.0,1.0
+POL-000607,Umbrella Coverage - Professional Services,13551.0,555591.0,0.8987,5668.0,10602.0,0.219,1.0
+POL-000608,Auto Liability - Hospitality,14972.0,254524.0,0.3269,15022.0,14889.0,0.0,1.0
+POL-000609,Umbrella Coverage - Education,10188.0,387144.0,0.6911,10009.0,8343.0,0.0,1.0
+POL-000610,Errors & Omissions - Financial Services,13014.0,442476.0,0.1852,5059.0,9366.0,0.2164,1.0
+POL-000611,Cyber Liability - Technology,34183.0,1504052.0,0.3353,16811.0,43342.0,0.0,1.0
+POL-000612,Auto Liability - Technology,10000.0,400000.0,0.5861,6345.0,11497.0,0.0,1.0
+POL-000613,Crime Insurance - Financial Services,10000.0,290000.0,0.0,2604.0,7982.0,0.0,1.0
+POL-000614,Commercial Property - Construction,10000.0,270000.0,0.0,9108.0,9467.0,0.0,1.0
+POL-000615,Marine Cargo - Hospitality,10000.0,320000.0,0.414,8145.0,12539.0,0.0273,1.0
+POL-000616,Fiduciary Liability - Technology,16017.0,288306.0,0.7635,11790.0,17240.0,0.0,1.0
+POL-000617,Directors & Officers - Professional Services,10000.0,240000.0,0.0,7245.0,8395.0,0.0,1.0
+POL-000618,Workers Compensation - Financial Services,10000.0,290000.0,0.7431,5623.0,10740.0,0.0,1.0
+POL-000619,Auto Liability - Energy,17545.0,333355.0,0.7752,6527.0,15621.0,0.0,0.6426
+POL-000620,Commercial Property - Real Estate,19792.0,197920.0,0.8933,9643.0,20904.0,0.0,1.0
+POL-000621,Product Liability - Construction,10000.0,230000.0,0.5948,5388.0,9714.0,0.0,1.0
+POL-000622,Professional Liability - Construction,10000.0,250000.0,0.0,6662.0,10018.0,0.0,1.0
+POL-000623,Product Liability - Manufacturing,10000.0,170000.0,0.5086,5653.0,8809.0,0.0,1.0
+POL-000624,Fiduciary Liability - Professional Services,10000.0,200000.0,0.0,5648.0,10489.0,0.0,1.0
+POL-000625,Auto Liability - Technology,13388.0,294536.0,0.0,4878.0,15509.0,0.2185,1.0
+POL-000626,Environmental Liability - Hospitality,10000.0,180000.0,0.5721,6621.0,10911.0,0.0,1.0
+POL-000627,Product Liability - Education,20450.0,552150.0,0.0,14299.0,21055.0,0.1369,1.0
+POL-000628,Environmental Liability - Energy,10000.0,260000.0,0.3041,3567.0,10611.0,0.0,1.0
+POL-000629,Employment Practices - Hospitality,10000.0,270000.0,0.486,3783.0,10513.0,0.2188,1.0
+POL-000630,Professional Liability - Manufacturing,10000.0,420000.0,0.8164,10303.0,8834.0,0.0,1.0
+POL-000631,Fiduciary Liability - Manufacturing,15100.0,166100.0,0.0,8018.0,15746.0,0.0,0.6305
+POL-000632,Commercial Property - Manufacturing,10000.0,400000.0,0.5653,4263.0,10177.0,0.0,1.0
+POL-000633,Umbrella Coverage - Education,10000.0,210000.0,0.5341,6156.0,11317.0,0.0,1.0
+POL-000634,Professional Liability - Real Estate,21402.0,214020.0,0.4658,10542.0,25912.0,0.0,1.0
+POL-000635,Environmental Liability - Construction,10000.0,180000.0,0.1113,3149.0,7923.0,0.0,1.0
+POL-000636,Workers Compensation - Retail,10000.0,450000.0,0.1316,3207.0,10450.0,0.0,1.0
+POL-000637,Crime Insurance - Construction,10000.0,360000.0,0.2601,4403.0,12331.0,0.0,1.0
+POL-000638,Workers Compensation - Energy,10000.0,440000.0,0.894,6721.0,9603.0,0.0,0.7592
+POL-000639,Marine Cargo - Real Estate,10000.0,460000.0,0.1569,3449.0,10589.0,0.0,1.0
+POL-000640,Umbrella Coverage - Construction,10000.0,190000.0,0.0,10179.0,8969.0,0.0,1.0
+POL-000641,Workers Compensation - Transportation,14221.0,213315.0,0.5971,6929.0,15064.0,0.0,1.0
+POL-000642,Fiduciary Liability - Manufacturing,10000.0,320000.0,0.0,3764.0,8821.0,0.0,1.0
+POL-000643,Crime Insurance - Real Estate,10000.0,310000.0,0.1995,3935.0,8316.0,0.0,1.0
+POL-000644,Umbrella Coverage - Transportation,10000.0,230000.0,0.7966,8026.0,7312.0,0.0,0.6178
+POL-000645,Product Liability - Hospitality,10593.0,307197.0,0.9777,8463.0,13553.0,0.0641,1.0
+POL-000646,Directors & Officers - Transportation,13553.0,636991.0,0.5604,6148.0,16956.0,0.0,1.0
+POL-000647,Directors & Officers - Education,10000.0,270000.0,0.1646,5545.0,8360.0,0.0,0.6635
+POL-000648,Errors & Omissions - Energy,10000.0,460000.0,0.1647,4123.0,12454.0,0.0,1.0
+POL-000649,Environmental Liability - Energy,10000.0,480000.0,0.1746,6886.0,10720.0,0.0,1.0
+POL-000650,Product Liability - Transportation,10000.0,380000.0,0.1088,4781.0,7450.0,0.281,0.921
+POL-000651,Workers Compensation - Technology,10000.0,290000.0,0.0,3975.0,11535.0,0.2405,1.0
+POL-000652,Auto Liability - Healthcare,41277.0,1816188.0,0.7866,19599.0,47846.0,0.0,1.0
+POL-000653,Fiduciary Liability - Retail,10000.0,250000.0,0.7051,11267.0,10187.0,0.0,1.0
+POL-000654,Cyber Liability - Construction,12117.0,545265.0,0.6906,6629.0,11260.0,0.0,1.0
+POL-000655,Marine Cargo - Professional Services,10000.0,320000.0,0.7815,4549.0,8833.0,0.0217,1.0
+POL-000656,Professional Liability - Education,10000.0,480000.0,0.3187,11629.0,12450.0,0.0,1.0
+POL-000657,Errors & Omissions - Retail,10000.0,300000.0,0.9721,5905.0,12598.0,0.0,1.0
+POL-000658,Environmental Liability - Real Estate,10000.0,140000.0,0.6194,4526.0,10855.0,0.1137,1.0
+POL-000659,Professional Liability - Energy,10000.0,380000.0,0.3931,3108.0,9835.0,0.0,1.0
+POL-000660,Environmental Liability - Construction,38992.0,1637664.0,0.7245,14329.0,31029.0,0.0,1.0
+POL-000661,Marine Cargo - Manufacturing,11229.0,269496.0,0.5802,3013.0,7861.0,0.0,1.0
+POL-000662,Marine Cargo - Hospitality,12380.0,210460.0,0.8791,9184.0,10458.0,0.0,1.0
+POL-000663,Commercial Property - Technology,10000.0,110000.0,0.0,5270.0,9300.0,0.0,1.0
+POL-000664,Auto Liability - Professional Services,55457.0,2440108.0,0.0,46444.0,71987.0,0.0,1.0
+POL-000665,Errors & Omissions - Energy,23948.0,239480.0,0.5384,19743.0,29383.0,0.0,1.0
+POL-000666,General Liability - Manufacturing,10000.0,280000.0,0.4636,8216.0,9760.0,0.0,1.0
+POL-000667,Crime Insurance - Real Estate,10000.0,190000.0,0.0,7189.0,10130.0,0.0,1.0
+POL-000668,Environmental Liability - Manufacturing,10000.0,120000.0,0.0,3717.0,12246.0,0.0,1.0
+POL-000669,Environmental Liability - Professional Services,12826.0,269346.0,0.9951,6101.0,12687.0,0.0929,1.0
+POL-000670,Environmental Liability - Technology,55549.0,1999764.0,0.971,34644.0,49601.0,0.0938,1.0
+POL-000671,Auto Liability - Hospitality,11137.0,423206.0,0.1946,7623.0,12395.0,0.0,1.0
+POL-000672,Marine Cargo - Hospitality,10000.0,380000.0,0.7956,5309.0,9951.0,0.2297,0.7394
+POL-000673,General Liability - Education,10000.0,320000.0,0.7876,2664.0,7030.0,0.0,1.0
+POL-000674,Umbrella Coverage - Healthcare,10000.0,360000.0,0.6145,4006.0,7278.0,0.0,1.0
+POL-000675,Directors & Officers - Manufacturing,17330.0,329270.0,0.8384,7780.0,18206.0,0.0,1.0
+POL-000676,Cyber Liability - Technology,10000.0,120000.0,0.0,5442.0,9997.0,0.0,0.8781
+POL-000677,Umbrella Coverage - Transportation,17996.0,431904.0,0.9657,9018.0,19643.0,0.0,1.0
+POL-000678,Environmental Liability - Education,10000.0,400000.0,0.93,5285.0,10555.0,0.0,1.0
+POL-000679,Auto Liability - Technology,10000.0,420000.0,0.218,7872.0,11596.0,0.0,0.7592
+POL-000680,Fiduciary Liability - Manufacturing,10000.0,470000.0,0.3275,5832.0,9439.0,0.0,1.0
+POL-000681,Environmental Liability - Transportation,10270.0,143780.0,0.191,5003.0,7258.0,0.0,1.0
+POL-000682,Umbrella Coverage - Financial Services,11137.0,222740.0,0.0,5004.0,11446.0,0.0,0.8823
+POL-000683,Umbrella Coverage - Energy,10000.0,150000.0,0.2481,7049.0,11522.0,0.18,1.0
+POL-000684,Directors & Officers - Financial Services,14754.0,177048.0,0.5818,5629.0,11824.0,0.0,1.0
+POL-000685,Errors & Omissions - Hospitality,10000.0,490000.0,0.0,5399.0,12549.0,0.0,1.0
+POL-000686,Product Liability - Transportation,10000.0,390000.0,0.1437,6376.0,9687.0,0.037,0.5149
+POL-000687,Umbrella Coverage - Technology,10000.0,400000.0,0.0,8240.0,10954.0,0.0,1.0
+POL-000688,Auto Liability - Energy,34008.0,1054248.0,0.9536,13577.0,40995.0,0.1478,1.0
+POL-000689,Umbrella Coverage - Healthcare,10000.0,240000.0,0.2161,6276.0,9581.0,0.2741,1.0
+POL-000690,Auto Liability - Technology,10000.0,410000.0,0.9702,4521.0,10159.0,0.2968,0.8275
+POL-000691,Commercial Property - Transportation,10000.0,380000.0,0.2744,3113.0,8287.0,0.0,1.0
+POL-000692,Auto Liability - Education,72363.0,3401061.0,0.4171,50735.0,60816.0,0.0,1.0
+POL-000693,Cyber Liability - Construction,10000.0,260000.0,0.2106,6547.0,10717.0,0.0,1.0
+POL-000694,Workers Compensation - Construction,17138.0,274208.0,0.0,4733.0,12778.0,0.0,1.0
+POL-000695,Crime Insurance - Transportation,14872.0,371800.0,0.7585,5961.0,11785.0,0.2082,1.0
+POL-000696,Professional Liability - Education,10000.0,260000.0,0.3367,3195.0,7981.0,0.0,1.0
+POL-000697,Product Liability - Transportation,11678.0,385374.0,0.3546,12628.0,14444.0,0.0,0.5916
+POL-000698,Fiduciary Liability - Professional Services,10756.0,419484.0,0.0,8733.0,8359.0,0.0,1.0
+POL-000699,Employment Practices - Real Estate,10932.0,360756.0,0.5461,7323.0,9834.0,0.0,1.0
+POL-000700,Commercial Property - Retail,10000.0,220000.0,0.8776,3046.0,8793.0,0.0,1.0
+POL-000701,Cyber Liability - Hospitality,10000.0,320000.0,0.7608,4260.0,7330.0,0.0,1.0
+POL-000702,Umbrella Coverage - Education,10424.0,104240.0,0.0,3547.0,8614.0,0.1918,0.5671
+POL-000703,Errors & Omissions - Manufacturing,20733.0,663456.0,0.6857,7578.0,15959.0,0.0,1.0
+POL-000704,Auto Liability - Real Estate,10000.0,340000.0,0.3027,3817.0,8542.0,0.0,1.0
+POL-000705,Commercial Property - Financial Services,10758.0,365772.0,0.8361,3928.0,7778.0,0.0,1.0
+POL-000706,Umbrella Coverage - Transportation,16781.0,167810.0,0.0,5771.0,16244.0,0.0,1.0
+POL-000707,Environmental Liability - Manufacturing,10000.0,480000.0,0.0,7274.0,12599.0,0.0815,1.0
+POL-000708,Directors & Officers - Real Estate,10000.0,300000.0,0.0,6390.0,12716.0,0.0,1.0
+POL-000709,Product Liability - Technology,13260.0,265200.0,0.0,5358.0,13749.0,0.0,1.0
+POL-000710,Umbrella Coverage - Real Estate,10000.0,290000.0,0.5943,4938.0,11490.0,0.0,1.0
+POL-000711,Professional Liability - Technology,20015.0,660495.0,0.6764,13009.0,17126.0,0.0,1.0
+POL-000712,Directors & Officers - Real Estate,10000.0,170000.0,0.0,7789.0,11984.0,0.0,1.0
+POL-000713,Auto Liability - Hospitality,10000.0,190000.0,0.0,10476.0,10622.0,0.0,1.0
+POL-000714,Commercial Property - Retail,11656.0,314712.0,0.5571,7044.0,11855.0,0.0,0.8603
+POL-000715,Marine Cargo - Professional Services,16698.0,333960.0,0.1847,12364.0,21220.0,0.0,1.0
+POL-000716,Cyber Liability - Education,10000.0,470000.0,0.6674,6706.0,11405.0,0.0,1.0
+POL-000717,Employment Practices - Energy,10000.0,420000.0,0.4999,14246.0,12663.0,0.0,1.0
+POL-000718,Product Liability - Transportation,10000.0,100000.0,0.0,3219.0,8686.0,0.0,1.0
+POL-000719,General Liability - Energy,10627.0,478215.0,0.0,7391.0,11280.0,0.0,1.0
+POL-000720,Cyber Liability - Professional Services,11718.0,457002.0,0.0,5938.0,11282.0,0.2072,1.0
+POL-000721,General Liability - Transportation,10000.0,460000.0,0.5397,7363.0,10619.0,0.0,0.6633
+POL-000722,Environmental Liability - Real Estate,16216.0,518912.0,0.0,18287.0,20831.0,0.0,1.0
+POL-000723,Commercial Property - Real Estate,10000.0,370000.0,0.118,7710.0,12342.0,0.0,1.0
+POL-000724,Directors & Officers - Energy,10000.0,350000.0,0.6593,5168.0,11667.0,0.0,1.0
+POL-000725,General Liability - Hospitality,10000.0,400000.0,0.8946,5399.0,10166.0,0.0,1.0
+POL-000726,Environmental Liability - Manufacturing,14856.0,178272.0,0.0,7454.0,15122.0,0.2304,1.0
+POL-000727,Commercial Property - Professional Services,15009.0,180108.0,0.0,8643.0,12817.0,0.0,1.0
+POL-000728,Umbrella Coverage - Construction,10000.0,200000.0,0.19,4161.0,7201.0,0.0,1.0
+POL-000729,Product Liability - Construction,10000.0,130000.0,0.4935,2794.0,8676.0,0.2086,0.8199
+POL-000730,Workers Compensation - Technology,10000.0,260000.0,0.1987,3348.0,10402.0,0.0,1.0
+POL-000731,Workers Compensation - Education,10000.0,480000.0,0.4074,6204.0,12247.0,0.0,1.0
+POL-000732,Professional Liability - Professional Services,11005.0,176080.0,0.3711,3966.0,10763.0,0.0,1.0
+POL-000733,Commercial Property - Construction,11016.0,165240.0,0.3225,8261.0,12657.0,0.0,1.0
+POL-000734,Crime Insurance - Transportation,10000.0,330000.0,0.0,6235.0,12200.0,0.0,1.0
+POL-000735,Environmental Liability - Real Estate,33441.0,635379.0,0.4008,14865.0,23925.0,0.0,1.0
+POL-000736,General Liability - Financial Services,10000.0,110000.0,0.0,3508.0,7078.0,0.0,1.0
+POL-000737,Environmental Liability - Retail,21693.0,390474.0,0.687,28800.0,24649.0,0.0701,1.0
+POL-000738,Crime Insurance - Transportation,43914.0,1229592.0,0.3865,16274.0,40784.0,0.0,1.0
+POL-000739,Umbrella Coverage - Energy,31701.0,919329.0,0.4263,18719.0,33349.0,0.1893,1.0
+POL-000740,General Liability - Real Estate,10000.0,380000.0,0.8693,5970.0,12577.0,0.0,1.0
+POL-000741,Cyber Liability - Technology,39552.0,711936.0,0.0,22101.0,47586.0,0.0,1.0
+POL-000742,Errors & Omissions - Technology,10022.0,370814.0,0.0,2628.0,8389.0,0.0,0.8229
+POL-000743,Marine Cargo - Professional Services,10000.0,260000.0,0.3082,2518.0,7818.0,0.0028,1.0
+POL-000744,Product Liability - Professional Services,10000.0,480000.0,0.4112,10241.0,9147.0,0.2821,1.0
+POL-000745,General Liability - Technology,10000.0,250000.0,0.772,3975.0,7562.0,0.0,1.0
+POL-000746,Crime Insurance - Education,10000.0,470000.0,0.6141,3945.0,11953.0,0.0,1.0
+POL-000747,Marine Cargo - Financial Services,10000.0,450000.0,0.299,2736.0,8614.0,0.0,0.898
+POL-000748,Marine Cargo - Professional Services,10000.0,290000.0,0.0,3029.0,9477.0,0.0734,1.0
+POL-000749,Marine Cargo - Education,10000.0,270000.0,0.0,3075.0,7225.0,0.0,0.8143
+POL-000750,Professional Liability - Manufacturing,10000.0,130000.0,0.3917,11867.0,12864.0,0.1054,1.0
+POL-000751,Crime Insurance - Transportation,22798.0,1048708.0,0.4433,10579.0,17885.0,0.0,1.0
+POL-000752,Cyber Liability - Healthcare,10000.0,120000.0,0.1514,7018.0,12362.0,0.0,1.0
+POL-000753,Umbrella Coverage - Real Estate,10000.0,490000.0,0.0,8114.0,7771.0,0.0,1.0
+POL-000754,Directors & Officers - Education,11743.0,152659.0,0.117,3734.0,8472.0,0.0,0.6353
+POL-000755,Product Liability - Retail,12770.0,229860.0,0.8038,9219.0,14945.0,0.0,1.0
+POL-000756,Product Liability - Retail,10000.0,200000.0,0.2051,4164.0,8638.0,0.0,0.8601
+POL-000757,Umbrella Coverage - Education,10000.0,400000.0,0.7242,3468.0,7238.0,0.0,1.0
+POL-000758,Product Liability - Real Estate,16406.0,360932.0,0.0,5416.0,14161.0,0.0,1.0
+POL-000759,Umbrella Coverage - Energy,10000.0,430000.0,0.572,6591.0,11836.0,0.0,0.8972
+POL-000760,Fiduciary Liability - Healthcare,10000.0,200000.0,0.0,6281.0,9078.0,0.0,0.8525
+POL-000761,Employment Practices - Manufacturing,10000.0,110000.0,0.0,6169.0,7831.0,0.0,1.0
+POL-000762,Environmental Liability - Professional Services,10000.0,250000.0,0.311,5462.0,9883.0,0.0,1.0
+POL-000763,Errors & Omissions - Retail,10000.0,270000.0,0.492,5450.0,9489.0,0.0,1.0
+POL-000764,General Liability - Professional Services,10000.0,330000.0,0.5375,7166.0,8882.0,0.2049,1.0
+POL-000765,Commercial Property - Real Estate,40200.0,1969800.0,0.9148,14356.0,30142.0,0.0,1.0
+POL-000766,Umbrella Coverage - Professional Services,10000.0,250000.0,0.8211,5291.0,10626.0,0.0,1.0
+POL-000767,Fiduciary Liability - Hospitality,10000.0,210000.0,0.318,3340.0,8030.0,0.0,0.8275
+POL-000768,Auto Liability - Education,29872.0,1403984.0,0.0,13638.0,25097.0,0.0,1.0
+POL-000769,Product Liability - Retail,15904.0,588448.0,0.8878,4747.0,15097.0,0.0,1.0
+POL-000770,Product Liability - Education,10000.0,460000.0,0.327,3482.0,10205.0,0.0,1.0
+POL-000771,Cyber Liability - Healthcare,10000.0,260000.0,0.9665,3820.0,7759.0,0.0,1.0
+POL-000772,Marine Cargo - Healthcare,24917.0,348838.0,0.0,10134.0,26701.0,0.0,1.0
+POL-000773,Auto Liability - Financial Services,10000.0,100000.0,0.4064,4943.0,12945.0,0.0,1.0
+POL-000774,Crime Insurance - Professional Services,13354.0,200310.0,0.2082,6752.0,11196.0,0.0,1.0
+POL-000775,Errors & Omissions - Financial Services,10000.0,400000.0,0.9522,6121.0,9805.0,0.0,1.0
+POL-000776,Environmental Liability - Professional Services,10000.0,390000.0,0.1955,6574.0,11131.0,0.0,1.0
+POL-000777,General Liability - Real Estate,10000.0,160000.0,0.9779,3491.0,11568.0,0.0,1.0
+POL-000778,Environmental Liability - Retail,10000.0,380000.0,0.6662,4518.0,7915.0,0.1235,1.0
+POL-000779,Directors & Officers - Healthcare,10652.0,489992.0,0.9293,13865.0,13710.0,0.0,1.0
+POL-000780,Professional Liability - Manufacturing,10000.0,490000.0,0.8142,4533.0,7513.0,0.2451,0.8286
+POL-000781,Cyber Liability - Retail,25942.0,596666.0,0.1627,16310.0,27326.0,0.0,1.0
+POL-000782,Auto Liability - Manufacturing,15191.0,258247.0,0.1226,10655.0,17222.0,0.271,1.0
+POL-000783,Employment Practices - Retail,11917.0,405178.0,0.1255,5757.0,14266.0,0.0,1.0
+POL-000784,Employment Practices - Manufacturing,10836.0,195048.0,0.404,5056.0,10305.0,0.0,0.8026
+POL-000785,Umbrella Coverage - Professional Services,13550.0,528450.0,0.0,14158.0,13509.0,0.0,1.0
+POL-000786,Fiduciary Liability - Retail,10000.0,430000.0,0.9128,7283.0,12185.0,0.0,1.0
+POL-000787,Environmental Liability - Hospitality,10000.0,470000.0,0.5164,6110.0,11710.0,0.1403,1.0
+POL-000788,Crime Insurance - Financial Services,24341.0,267751.0,0.682,32840.0,29160.0,0.0,1.0
+POL-000789,Product Liability - Healthcare,10000.0,120000.0,0.8314,3752.0,7795.0,0.0,1.0
+POL-000790,Product Liability - Energy,10000.0,410000.0,0.2018,3641.0,7937.0,0.0,1.0
+POL-000791,Fiduciary Liability - Technology,10000.0,330000.0,0.5634,5143.0,8024.0,0.0,1.0
+POL-000792,Employment Practices - Professional Services,10000.0,230000.0,0.1812,12546.0,10636.0,0.0,1.0
+POL-000793,Errors & Omissions - Construction,10000.0,440000.0,0.0,5330.0,9994.0,0.0,1.0
+POL-000794,Cyber Liability - Financial Services,43476.0,434760.0,0.5588,27928.0,40344.0,0.0,1.0
+POL-000795,Employment Practices - Hospitality,25195.0,377925.0,0.3283,16132.0,21084.0,0.0,0.9929
+POL-000796,Commercial Property - Financial Services,10417.0,343761.0,0.8762,6384.0,13301.0,0.1922,1.0
+POL-000797,Fiduciary Liability - Education,12092.0,314392.0,0.7202,4359.0,12564.0,0.0,1.0
+POL-000798,Professional Liability - Manufacturing,10000.0,370000.0,0.9505,3553.0,7849.0,0.0,1.0
+POL-000799,Marine Cargo - Transportation,14605.0,715645.0,0.4931,4524.0,14781.0,0.0,1.0
+POL-000800,Employment Practices - Construction,10000.0,160000.0,0.0,11510.0,11229.0,0.0,1.0
+POL-000801,Product Liability - Professional Services,15859.0,206167.0,0.3084,4540.0,12825.0,0.0,1.0
+POL-000802,Errors & Omissions - Manufacturing,13963.0,684187.0,0.0,6152.0,14428.0,0.0,1.0
+POL-000803,Product Liability - Hospitality,20397.0,836277.0,0.4241,17077.0,26127.0,0.0,1.0
+POL-000804,Marine Cargo - Retail,17823.0,267345.0,0.5351,5583.0,15293.0,0.0,1.0
+POL-000805,Directors & Officers - Financial Services,10000.0,370000.0,0.4525,3626.0,10731.0,0.0,1.0
+POL-000806,Directors & Officers - Energy,10000.0,160000.0,0.3568,7191.0,12735.0,0.0,0.9297
+POL-000807,Professional Liability - Real Estate,17134.0,719628.0,0.0,9013.0,13181.0,0.0,0.5835
+POL-000808,Umbrella Coverage - Professional Services,10000.0,320000.0,0.3594,3995.0,8541.0,0.0,1.0
+POL-000809,Cyber Liability - Education,10000.0,290000.0,0.2819,4703.0,12715.0,0.0842,1.0
+POL-000810,Product Liability - Education,10000.0,230000.0,0.3646,3525.0,8294.0,0.0056,1.0
+POL-000811,Marine Cargo - Real Estate,12817.0,397327.0,0.2305,8229.0,14638.0,0.2783,0.6834
+POL-000812,Commercial Property - Healthcare,12328.0,123280.0,0.7775,7287.0,14719.0,0.0,0.744
+POL-000813,Umbrella Coverage - Construction,10000.0,260000.0,0.9126,5653.0,9366.0,0.0,1.0
+POL-000814,Environmental Liability - Manufacturing,10000.0,430000.0,0.9875,6706.0,10818.0,0.0,1.0
+POL-000815,Professional Liability - Healthcare,10000.0,450000.0,0.9806,8050.0,11860.0,0.0,1.0
+POL-000816,Umbrella Coverage - Education,10000.0,250000.0,0.592,4359.0,10320.0,0.0,1.0
+POL-000817,Umbrella Coverage - Professional Services,19805.0,950640.0,0.2009,12583.0,19101.0,0.0,1.0
+POL-000818,General Liability - Healthcare,12971.0,622608.0,0.9089,4983.0,16326.0,0.1961,0.5318
+POL-000819,Umbrella Coverage - Hospitality,80125.0,881375.0,0.5497,76127.0,84641.0,0.0,1.0
+POL-000820,Errors & Omissions - Education,14251.0,641295.0,0.7179,5736.0,13537.0,0.0,1.0
+POL-000821,Umbrella Coverage - Transportation,10000.0,460000.0,0.5135,5584.0,9099.0,0.0,1.0
+POL-000822,Environmental Liability - Education,10000.0,440000.0,0.2932,6353.0,10826.0,0.0,1.0
+POL-000823,Workers Compensation - Transportation,10679.0,448518.0,0.7307,7677.0,12131.0,0.0,1.0
+POL-000824,Professional Liability - Transportation,10000.0,360000.0,0.2377,8179.0,11838.0,0.0,1.0
+POL-000825,General Liability - Energy,10000.0,210000.0,0.3539,2623.0,8399.0,0.0,1.0
+POL-000826,Directors & Officers - Healthcare,10000.0,470000.0,0.7731,5177.0,8181.0,0.0,1.0
+POL-000827,Product Liability - Transportation,10000.0,390000.0,0.8254,4567.0,8519.0,0.0079,1.0
+POL-000828,Auto Liability - Manufacturing,26112.0,1201152.0,0.0,25121.0,25962.0,0.0,1.0
+POL-000829,Directors & Officers - Energy,15709.0,377016.0,0.0,6644.0,14007.0,0.0,0.5585
+POL-000830,Crime Insurance - Retail,10000.0,140000.0,0.9682,4449.0,10055.0,0.0,0.7502
+POL-000831,General Liability - Manufacturing,10889.0,315781.0,0.2322,4635.0,11229.0,0.0,1.0
+POL-000832,General Liability - Professional Services,10000.0,360000.0,0.1784,3015.0,7219.0,0.2278,1.0
+POL-000833,Workers Compensation - Real Estate,10000.0,360000.0,0.4523,3979.0,8572.0,0.0,1.0
+POL-000834,Crime Insurance - Real Estate,13156.0,289432.0,0.8184,6458.0,15392.0,0.0,0.5413
+POL-000835,Cyber Liability - Technology,10000.0,490000.0,0.1552,3631.0,10153.0,0.0,1.0
+POL-000836,Professional Liability - Real Estate,10000.0,260000.0,0.1943,6167.0,9725.0,0.0,1.0
+POL-000837,Errors & Omissions - Retail,26130.0,914550.0,0.9254,6152.0,20391.0,0.0,0.5474
+POL-000838,Umbrella Coverage - Manufacturing,10000.0,470000.0,0.0,5523.0,12484.0,0.0183,1.0
+POL-000839,Cyber Liability - Transportation,10000.0,160000.0,0.0,4404.0,8789.0,0.2827,1.0
+POL-000840,Employment Practices - Energy,10000.0,160000.0,0.1185,5956.0,9181.0,0.0,0.5739
+POL-000841,General Liability - Technology,10000.0,480000.0,0.7615,4870.0,7662.0,0.0,1.0
+POL-000842,Errors & Omissions - Manufacturing,10000.0,100000.0,0.8627,8322.0,9141.0,0.0,0.603
+POL-000843,General Liability - Construction,10000.0,280000.0,0.8772,8118.0,12575.0,0.0,1.0
+POL-000844,Employment Practices - Hospitality,10000.0,330000.0,0.8417,3063.0,7031.0,0.0,1.0
+POL-000845,Directors & Officers - Technology,18677.0,317509.0,0.6891,14768.0,23765.0,0.0,1.0
+POL-000846,Product Liability - Education,10000.0,310000.0,0.6469,3438.0,9363.0,0.0,1.0
+POL-000847,Environmental Liability - Real Estate,10000.0,400000.0,0.5101,6197.0,10671.0,0.0,1.0
+POL-000848,Directors & Officers - Manufacturing,10000.0,280000.0,0.7118,3505.0,10352.0,0.0,1.0
+POL-000849,Professional Liability - Construction,30888.0,833976.0,0.4065,13580.0,27202.0,0.0,1.0
+POL-000850,Fiduciary Liability - Manufacturing,10000.0,130000.0,0.3281,8237.0,7445.0,0.1977,1.0
+POL-000851,Workers Compensation - Professional Services,10000.0,300000.0,0.6079,3614.0,7687.0,0.0,1.0
+POL-000852,Product Liability - Healthcare,10000.0,430000.0,0.7476,4542.0,7644.0,0.0,0.6581
+POL-000853,Product Liability - Technology,10000.0,110000.0,0.6142,7982.0,12718.0,0.0,0.6575
+POL-000854,Marine Cargo - Manufacturing,10000.0,240000.0,0.0,5998.0,11266.0,0.0,1.0
+POL-000855,Crime Insurance - Professional Services,10000.0,420000.0,0.9373,3734.0,9187.0,0.0,0.8301
+POL-000856,Professional Liability - Real Estate,11745.0,446310.0,0.1406,8854.0,14799.0,0.0,1.0
+POL-000857,Crime Insurance - Hospitality,13687.0,602228.0,0.0,3113.0,9920.0,0.1804,1.0
+POL-000858,Directors & Officers - Energy,23081.0,646268.0,0.0,16696.0,27433.0,0.0,1.0
+POL-000859,Marine Cargo - Hospitality,10000.0,470000.0,0.4895,5792.0,9958.0,0.0,1.0
+POL-000860,Commercial Property - Education,10000.0,290000.0,0.9874,8278.0,12626.0,0.0,1.0
+POL-000861,Environmental Liability - Manufacturing,10000.0,330000.0,0.9452,4894.0,8499.0,0.0,1.0
+POL-000862,Employment Practices - Manufacturing,11805.0,484005.0,0.814,5552.0,10812.0,0.0,0.5851
+POL-000863,Product Liability - Healthcare,10000.0,120000.0,0.0,6482.0,11707.0,0.0,1.0
+POL-000864,Employment Practices - Education,10000.0,360000.0,0.3864,2897.0,8440.0,0.0,1.0
+POL-000865,Commercial Property - Professional Services,10000.0,310000.0,0.2189,2682.0,8595.0,0.0,1.0
+POL-000866,Cyber Liability - Healthcare,10000.0,310000.0,0.9412,5610.0,7051.0,0.0544,1.0
+POL-000867,Auto Liability - Transportation,13332.0,626604.0,0.6394,4342.0,13142.0,0.0,1.0
+POL-000868,Workers Compensation - Healthcare,32159.0,1061247.0,0.0,36666.0,40687.0,0.0988,1.0
+POL-000869,Workers Compensation - Financial Services,10000.0,310000.0,0.9095,8243.0,12564.0,0.0,1.0
+POL-000870,Umbrella Coverage - Healthcare,10000.0,140000.0,0.0,4345.0,9724.0,0.0302,1.0
+POL-000871,Directors & Officers - Professional Services,20382.0,754134.0,0.5433,12221.0,25455.0,0.0923,0.8168
+POL-000872,Crime Insurance - Professional Services,10000.0,180000.0,0.0,8032.0,11544.0,0.0,1.0
+POL-000873,Environmental Liability - Education,16982.0,713244.0,0.3668,12450.0,14741.0,0.0,1.0
+POL-000874,Crime Insurance - Real Estate,23665.0,307645.0,0.0,12511.0,30430.0,0.0,1.0
+POL-000875,Cyber Liability - Financial Services,10627.0,499469.0,0.0,5620.0,11543.0,0.0,1.0
+POL-000876,Environmental Liability - Technology,10739.0,343648.0,0.7016,11235.0,11576.0,0.0079,1.0
+POL-000877,Directors & Officers - Education,10000.0,170000.0,0.5442,5005.0,12284.0,0.0,1.0
+POL-000878,Commercial Property - Energy,10000.0,460000.0,0.5437,5181.0,11714.0,0.0,1.0
+POL-000879,General Liability - Retail,10000.0,470000.0,0.2872,5219.0,9026.0,0.0,1.0
+POL-000880,Environmental Liability - Energy,10000.0,240000.0,0.2568,4612.0,10541.0,0.0,1.0
+POL-000881,Auto Liability - Transportation,10000.0,340000.0,0.0,4139.0,8947.0,0.0,1.0
+POL-000882,Marine Cargo - Manufacturing,10000.0,210000.0,0.5619,6246.0,10515.0,0.034,1.0
+POL-000883,Directors & Officers - Transportation,11587.0,220153.0,0.4989,4152.0,12509.0,0.0,1.0
+POL-000884,Employment Practices - Education,11484.0,413424.0,0.0,6651.0,8429.0,0.0,1.0
+POL-000885,Marine Cargo - Hospitality,11635.0,267605.0,0.622,13390.0,13168.0,0.0,1.0
+POL-000886,Product Liability - Manufacturing,17259.0,258885.0,0.4562,4245.0,13948.0,0.0,0.548
+POL-000887,Commercial Property - Retail,10000.0,130000.0,0.1474,4844.0,7355.0,0.0,1.0
+POL-000888,Fiduciary Liability - Financial Services,10000.0,430000.0,0.2918,7419.0,10696.0,0.2996,1.0
+POL-000889,Umbrella Coverage - Construction,10335.0,175695.0,0.3616,5358.0,9079.0,0.0,0.8576
+POL-000890,Fiduciary Liability - Financial Services,10394.0,145516.0,0.4419,12140.0,10243.0,0.0,1.0
+POL-000891,Cyber Liability - Energy,40606.0,609090.0,0.8735,22481.0,34667.0,0.0,1.0
+POL-000892,Umbrella Coverage - Hospitality,10000.0,100000.0,0.5383,7962.0,11879.0,0.0,1.0
+POL-000893,Marine Cargo - Financial Services,10000.0,160000.0,0.6345,3600.0,10873.0,0.0,1.0
+POL-000894,Workers Compensation - Transportation,10023.0,160368.0,0.7777,5368.0,7655.0,0.0,1.0
+POL-000895,Cyber Liability - Construction,10000.0,170000.0,0.5178,6804.0,9971.0,0.0,1.0
+POL-000896,General Liability - Financial Services,10000.0,320000.0,0.0,3108.0,9267.0,0.0,1.0
+POL-000897,Directors & Officers - Professional Services,30289.0,393757.0,0.6614,14489.0,24637.0,0.0,1.0
+POL-000898,Umbrella Coverage - Professional Services,51355.0,2465040.0,0.0,21724.0,44718.0,0.0,1.0
+POL-000899,Auto Liability - Energy,10000.0,190000.0,0.6437,3621.0,11024.0,0.0631,1.0
+POL-000900,Employment Practices - Professional Services,10000.0,160000.0,0.4546,5990.0,9498.0,0.2112,1.0
+POL-000901,General Liability - Technology,13446.0,282366.0,0.8077,8805.0,16525.0,0.0,1.0
+POL-000902,Errors & Omissions - Professional Services,10000.0,100000.0,0.8589,6446.0,9937.0,0.0619,1.0
+POL-000903,Product Liability - Financial Services,10000.0,200000.0,0.9576,2883.0,9432.0,0.1263,0.7554
+POL-000904,Cyber Liability - Financial Services,11101.0,444040.0,0.5014,5404.0,9267.0,0.2744,0.5275
+POL-000905,Errors & Omissions - Professional Services,19419.0,815598.0,0.2848,8840.0,22183.0,0.0,0.9913
+POL-000906,Commercial Property - Retail,12790.0,473230.0,0.0,6912.0,14496.0,0.1169,1.0
+POL-000907,Workers Compensation - Healthcare,10000.0,190000.0,0.0,7329.0,12739.0,0.0,1.0
+POL-000908,Umbrella Coverage - Healthcare,21859.0,918078.0,0.0,14312.0,23209.0,0.2004,0.7539
+POL-000909,General Liability - Retail,19420.0,951580.0,0.5788,9608.0,19551.0,0.0,1.0
+POL-000910,Crime Insurance - Hospitality,10000.0,460000.0,0.0,5789.0,12583.0,0.0,1.0
+POL-000911,Professional Liability - Financial Services,27049.0,676225.0,0.5636,14120.0,30062.0,0.0,0.7566
+POL-000912,Errors & Omissions - Real Estate,10000.0,290000.0,0.7495,2295.0,7447.0,0.0,1.0
+POL-000913,Fiduciary Liability - Healthcare,10000.0,220000.0,0.2862,4288.0,12401.0,0.0,1.0
+POL-000914,Marine Cargo - Retail,10000.0,300000.0,0.9205,6774.0,10012.0,0.0,1.0
+POL-000915,Fiduciary Liability - Technology,12346.0,320996.0,0.5311,2889.0,8771.0,0.0,1.0
+POL-000916,Environmental Liability - Hospitality,10000.0,380000.0,0.2244,4885.0,12797.0,0.0377,0.8741
+POL-000917,Employment Practices - Retail,12299.0,455063.0,0.3806,9540.0,13316.0,0.0,1.0
+POL-000918,Crime Insurance - Hospitality,24031.0,552713.0,0.6782,16906.0,30245.0,0.0,1.0
+POL-000919,Workers Compensation - Construction,11577.0,115770.0,0.6914,8285.0,13190.0,0.2266,1.0
+POL-000920,Professional Liability - Technology,10000.0,420000.0,0.2667,5607.0,11087.0,0.0,0.7051
+POL-000921,Cyber Liability - Manufacturing,10000.0,130000.0,0.6824,5322.0,7198.0,0.0,1.0
+POL-000922,Environmental Liability - Energy,10000.0,300000.0,0.9332,7307.0,10872.0,0.0,1.0
+POL-000923,Cyber Liability - Technology,12531.0,513771.0,0.6627,5588.0,16187.0,0.0,1.0
+POL-000924,Errors & Omissions - Hospitality,33855.0,1523475.0,0.1199,18959.0,33889.0,0.0,1.0
+POL-000925,Product Liability - Healthcare,10000.0,240000.0,0.3243,7540.0,11312.0,0.0466,1.0
+POL-000926,Auto Liability - Financial Services,22755.0,318570.0,0.0,16788.0,26676.0,0.0,1.0
+POL-000927,Directors & Officers - Manufacturing,10000.0,100000.0,0.9136,6458.0,10165.0,0.0,1.0
+POL-000928,General Liability - Transportation,10000.0,230000.0,0.4603,5207.0,9198.0,0.0,1.0
+POL-000929,Directors & Officers - Retail,10000.0,300000.0,0.2889,7723.0,10594.0,0.0,1.0
+POL-000930,General Liability - Manufacturing,10000.0,420000.0,0.968,3719.0,8303.0,0.0,1.0
+POL-000931,Marine Cargo - Professional Services,16379.0,229306.0,0.7118,13968.0,19631.0,0.0,0.7792
+POL-000932,Auto Liability - Financial Services,15793.0,758064.0,0.0,7629.0,17029.0,0.0383,1.0
+POL-000933,Fiduciary Liability - Energy,10000.0,470000.0,0.9169,2720.0,8827.0,0.0,1.0
+POL-000934,Errors & Omissions - Healthcare,10000.0,330000.0,0.7182,6145.0,11658.0,0.0,1.0
+POL-000935,Employment Practices - Real Estate,10000.0,370000.0,0.0,3696.0,11495.0,0.1984,1.0
+POL-000936,Crime Insurance - Transportation,10000.0,230000.0,0.5603,5485.0,9640.0,0.0,1.0
+POL-000937,Employment Practices - Transportation,20776.0,831040.0,0.3106,10799.0,21874.0,0.0,1.0
+POL-000938,Employment Practices - Retail,10000.0,380000.0,0.7747,9284.0,7815.0,0.0,0.7216
+POL-000939,Cyber Liability - Technology,20975.0,1006800.0,0.4185,14789.0,22275.0,0.0,1.0
+POL-000940,Crime Insurance - Real Estate,10000.0,280000.0,0.524,13446.0,11912.0,0.0,1.0
+POL-000941,Directors & Officers - Transportation,18213.0,309621.0,0.0,8945.0,20957.0,0.0,1.0
+POL-000942,Cyber Liability - Energy,14856.0,668520.0,0.935,4084.0,13364.0,0.072,0.6301
+POL-000943,Umbrella Coverage - Education,10000.0,360000.0,0.9864,6914.0,12266.0,0.0,1.0
+POL-000944,Commercial Property - Construction,13859.0,443488.0,0.9298,5688.0,10871.0,0.0,1.0
+POL-000945,Professional Liability - Healthcare,10000.0,450000.0,0.0,5652.0,11197.0,0.1023,1.0
+POL-000946,Product Liability - Technology,10000.0,460000.0,0.755,4490.0,7728.0,0.0,1.0
+POL-000947,Cyber Liability - Construction,16371.0,769437.0,0.0,12270.0,17702.0,0.0,1.0
+POL-000948,Errors & Omissions - Real Estate,10000.0,120000.0,0.0,5921.0,10530.0,0.0,0.8062
+POL-000949,Fiduciary Liability - Manufacturing,24737.0,470003.0,0.2453,14413.0,22837.0,0.0,1.0
+POL-000950,Commercial Property - Manufacturing,10000.0,190000.0,0.9749,4657.0,10705.0,0.0,1.0
+POL-000951,Cyber Liability - Real Estate,10000.0,160000.0,0.1322,3790.0,11226.0,0.0308,1.0
+POL-000952,Directors & Officers - Transportation,10000.0,100000.0,0.0,3396.0,11098.0,0.0,0.9187
+POL-000953,Professional Liability - Financial Services,10000.0,180000.0,0.4961,4257.0,7739.0,0.0,1.0
+POL-000954,Crime Insurance - Transportation,35691.0,785202.0,0.9235,14309.0,43566.0,0.0,1.0
+POL-000955,Professional Liability - Energy,10000.0,170000.0,0.5451,4006.0,9939.0,0.0,1.0
+POL-000956,Auto Liability - Energy,19796.0,554288.0,0.0,12024.0,23692.0,0.2023,1.0
+POL-000957,General Liability - Transportation,20481.0,307215.0,0.3182,17951.0,16601.0,0.0,1.0
+POL-000958,Professional Liability - Technology,10000.0,370000.0,0.4491,4608.0,9255.0,0.0,1.0
+POL-000959,Crime Insurance - Energy,10000.0,220000.0,0.8998,4907.0,8361.0,0.0,1.0
+POL-000960,Workers Compensation - Technology,10000.0,300000.0,0.3749,3411.0,8928.0,0.0,1.0
+POL-000961,Professional Liability - Retail,19405.0,717985.0,0.0,13895.0,23955.0,0.0,1.0
+POL-000962,Environmental Liability - Technology,10000.0,210000.0,0.3145,6766.0,12250.0,0.0,1.0
+POL-000963,General Liability - Manufacturing,10000.0,230000.0,0.0,5238.0,9842.0,0.0,1.0
+POL-000964,Commercial Property - Energy,10000.0,200000.0,0.2926,4007.0,9853.0,0.0,1.0
+POL-000965,Directors & Officers - Education,10000.0,110000.0,0.9417,3538.0,7070.0,0.0,0.8408
+POL-000966,Marine Cargo - Manufacturing,14758.0,560804.0,0.0,7429.0,11113.0,0.1081,1.0
+POL-000967,Errors & Omissions - Hospitality,13376.0,387904.0,0.6258,6047.0,9752.0,0.0,1.0
+POL-000968,Marine Cargo - Manufacturing,15676.0,611364.0,0.9923,12062.0,17681.0,0.0,0.8288
+POL-000969,Errors & Omissions - Professional Services,17739.0,727299.0,0.2389,9391.0,15088.0,0.0,1.0
+POL-000970,Umbrella Coverage - Technology,10000.0,380000.0,0.1419,3280.0,7026.0,0.0,1.0
+POL-000971,Commercial Property - Retail,10000.0,290000.0,0.735,3268.0,8144.0,0.0,0.5999
+POL-000972,Marine Cargo - Hospitality,32490.0,844740.0,0.5422,21146.0,39750.0,0.2082,1.0
+POL-000973,Crime Insurance - Energy,10000.0,240000.0,0.0,2768.0,7759.0,0.0,1.0
+POL-000974,General Liability - Transportation,10000.0,190000.0,0.5429,4216.0,10188.0,0.0,1.0
+POL-000975,Auto Liability - Healthcare,25096.0,1003840.0,0.7674,28952.0,26593.0,0.0,1.0
+POL-000976,Umbrella Coverage - Energy,19775.0,454825.0,0.8273,7996.0,15319.0,0.0394,1.0
+POL-000977,Workers Compensation - Technology,22291.0,913931.0,0.7372,12492.0,19003.0,0.0391,1.0
+POL-000978,Employment Practices - Professional Services,10000.0,450000.0,0.0,5310.0,10250.0,0.2237,1.0
+POL-000979,Professional Liability - Transportation,10000.0,160000.0,0.243,2952.0,8173.0,0.0,1.0
+POL-000980,General Liability - Transportation,20173.0,322768.0,0.8067,11473.0,16993.0,0.0,1.0
+POL-000981,Umbrella Coverage - Real Estate,24613.0,418421.0,0.6409,14036.0,22063.0,0.0,1.0
+POL-000982,General Liability - Construction,10000.0,430000.0,0.1746,7195.0,10850.0,0.0,1.0
+POL-000983,Marine Cargo - Hospitality,10000.0,370000.0,0.8677,7528.0,12837.0,0.0,1.0
+POL-000984,Auto Liability - Energy,10000.0,100000.0,0.3557,5108.0,12283.0,0.0,0.7908
+POL-000985,Environmental Liability - Energy,10000.0,100000.0,0.5682,4153.0,11176.0,0.0156,1.0
+POL-000986,Fiduciary Liability - Transportation,10000.0,370000.0,0.5156,6224.0,12462.0,0.0,1.0
+POL-000987,Commercial Property - Healthcare,10000.0,130000.0,0.1934,6169.0,12015.0,0.0077,1.0
+POL-000988,Directors & Officers - Healthcare,10000.0,340000.0,0.5758,3309.0,10540.0,0.0079,1.0
+POL-000989,Marine Cargo - Professional Services,13925.0,626625.0,0.1605,4351.0,11862.0,0.0,1.0
+POL-000990,Commercial Property - Manufacturing,15916.0,350152.0,0.8752,7165.0,13279.0,0.0,0.5633
+POL-000991,Fiduciary Liability - Technology,10000.0,380000.0,0.0,4655.0,7258.0,0.0,1.0
+POL-000992,Product Liability - Professional Services,17954.0,412942.0,0.9636,11938.0,18946.0,0.0513,1.0
+POL-000993,Umbrella Coverage - Healthcare,19126.0,554654.0,0.4438,6887.0,19626.0,0.0,0.6891
+POL-000994,Fiduciary Liability - Technology,25081.0,250810.0,0.4011,11964.0,17689.0,0.0,1.0
+POL-000995,Cyber Liability - Energy,10000.0,220000.0,0.4091,3805.0,9759.0,0.0,1.0
+POL-000996,Employment Practices - Professional Services,15505.0,232575.0,0.0,7170.0,14666.0,0.0,1.0
+POL-000997,Umbrella Coverage - Professional Services,10000.0,410000.0,0.4682,4944.0,8524.0,0.0,1.0
+POL-000998,General Liability - Hospitality,10000.0,280000.0,0.2875,5061.0,10967.0,0.0,1.0
+POL-000999,Fiduciary Liability - Financial Services,11820.0,366420.0,0.2261,5420.0,10743.0,0.0,1.0
+POL-001000,General Liability - Energy,10188.0,295452.0,0.1988,9554.0,10634.0,0.0,1.0
